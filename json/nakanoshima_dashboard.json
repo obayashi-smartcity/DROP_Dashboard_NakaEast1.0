@@ -1,16 +1,16 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-11-13T02:08:49.771265+00:00",
-    "latest_timestamp": "2026-11-12 16:48:03",
+    "generated_at": "2026-11-19T23:52:01.658965+00:00",
+    "latest_timestamp": "2026-11-16 22:14:00.504",
     "period": {
       "start": "2026-10-17",
-      "end": "2026-11-12"
+      "end": "2026-11-16"
     }
   },
   "summary": {
-    "registration_count": 45,
-    "drop_count": 19
+    "registration_count": 49,
+    "drop_count": 22
   },
   "registrations": [
     {
@@ -140,6 +140,22 @@
       "nicknames": [
         "Botasky",
         "kiki"
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "count": 3,
+      "nicknames": [
+        "koichi_kana",
+        "m.nakatani",
+        "中野道夫"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "count": 1,
+      "nicknames": [
+        "はる"
       ]
     }
   ],
@@ -458,6 +474,34 @@
       "created_at": "2026-11-12 16:48:03",
       "gender": "男性",
       "age_group": "50代"
+    },
+    {
+      "account_id": "6704ca48-00f1-704e-282a-54c353d0d943",
+      "nickname": "koichi_kana",
+      "created_at": "2026-11-13 20:24:32",
+      "gender": "男性",
+      "age_group": "50代"
+    },
+    {
+      "account_id": "f7547a58-7081-7011-d81f-640978bcc237",
+      "nickname": "中野道夫",
+      "created_at": "2026-11-13 20:26:07",
+      "gender": "男性",
+      "age_group": "60代"
+    },
+    {
+      "account_id": "e784da78-1021-7056-01ca-985875736850",
+      "nickname": "m.nakatani",
+      "created_at": "2026-11-13 20:32:35",
+      "gender": "男性",
+      "age_group": "60代"
+    },
+    {
+      "account_id": "47b48a18-9081-7085-9efc-92c223b5f2c3",
+      "nickname": "はる",
+      "created_at": "2026-11-16 21:53:40",
+      "gender": "女性",
+      "age_group": "20代"
     }
   ],
   "drops": [
@@ -650,6 +694,36 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/bac29473-6e07-468d-9209-b60f15c083ff_thumbnail.jpeg",
       "latitude": 34.692689464240736,
       "longitude": 135.5078706650808
+    },
+    {
+      "posted_at": "2026-11-13 12:45:52.871",
+      "account_id": "57848a18-c071-7052-75eb-3c458933b28d",
+      "nickname": "くふ",
+      "sentence": "きらきらのばらぞの橋 渡ってるときは見つけられない 川って動いてると改めて気づく",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/84c357f4-e55e-454a-8e2f-00cc2d3a6d03.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/84c357f4-e55e-454a-8e2f-00cc2d3a6d03_thumbnail.jpeg",
+      "latitude": 34.69255539544941,
+      "longitude": 135.50834316739972
+    },
+    {
+      "posted_at": "2026-11-13 20:35:45.889",
+      "account_id": "6704ca48-00f1-704e-282a-54c353d0d943",
+      "nickname": "koichi_kana",
+      "sentence": "中之島ばらぞの橋のたもと 素敵な夜の景色 水辺で語らう人々 素敵な笑顔",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/af19c6fb-5f87-466d-8fc4-a8e01fe82ba1.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/af19c6fb-5f87-466d-8fc4-a8e01fe82ba1_thumbnail.jpeg",
+      "latitude": 34.69243762085389,
+      "longitude": 135.50867002661866
+    },
+    {
+      "posted_at": "2026-11-16 22:14:00.504",
+      "account_id": "47b48a18-9081-7085-9efc-92c223b5f2c3",
+      "nickname": "はる",
+      "sentence": "川沿いの風、キラキラ光る水面 中之島公園の夜景を眺めるひととき 秋ならテラス席も良いかも 日常を離れてリフレッシュできる オススメの場所です",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/a8189741-2995-404a-a03b-2ccb6fc34a31.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/a8189741-2995-404a-a03b-2ccb6fc34a31_thumbnail.jpeg",
+      "latitude": 34.69177571459576,
+      "longitude": 135.507851431162
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-04T01:29:57.835352+00:00",
+    "generated_at": "2026-12-04T01:32:52.598651+00:00",
     "latest_timestamp": "2026-12-02 09:56:36",
     "period": {
       "start": "2026-10-17",
@@ -9,7 +9,7 @@
     }
   },
   "summary": {
-    "registration_count": 61,
+    "registration_count": 54,
     "drop_count": 20
   },
   "registrations": [
@@ -172,19 +172,6 @@
       "count": 1,
       "nicknames": [
         "mmmm"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "count": 7,
-      "nicknames": [
-        "a",
-        "a",
-        "a",
-        "a",
-        "a",
-        "a",
-        "futurekzono"
       ]
     },
     {
@@ -566,55 +553,6 @@
       "created_at": "2026-11-21 15:23:00",
       "gender": "男性",
       "age_group": "40代"
-    },
-    {
-      "account_id": "0724fa18-b011-705b-7582-9b39851c5660",
-      "nickname": "a",
-      "created_at": "2026-11-30 17:36:53",
-      "gender": "無回答",
-      "age_group": "30代"
-    },
-    {
-      "account_id": "07e4da88-e0f1-70ac-2f01-104519e23d4f",
-      "nickname": "a",
-      "created_at": "2026-11-30 17:37:12",
-      "gender": "無回答",
-      "age_group": "30代"
-    },
-    {
-      "account_id": "57e41a38-e091-70a6-e7b1-e7668a2415d5",
-      "nickname": "a",
-      "created_at": "2026-11-30 17:38:02",
-      "gender": "無回答",
-      "age_group": "30代"
-    },
-    {
-      "account_id": "27d4daa8-f0a1-7098-151a-d9f7bee3e3dc",
-      "nickname": "a",
-      "created_at": "2026-11-30 17:40:00",
-      "gender": "無回答",
-      "age_group": "30代"
-    },
-    {
-      "account_id": "a724ea98-9051-70af-5b43-90002d6e5bb2",
-      "nickname": "a",
-      "created_at": "2026-11-30 17:40:24",
-      "gender": "無回答",
-      "age_group": "30代"
-    },
-    {
-      "account_id": "87249a28-d021-70e3-e3fd-b69fe50dc412",
-      "nickname": "a",
-      "created_at": "2026-11-30 17:48:58",
-      "gender": "無回答",
-      "age_group": "30代"
-    },
-    {
-      "account_id": "77745a88-a0c1-7026-70ae-7232703402ce",
-      "nickname": "futurekzono",
-      "created_at": "2026-11-30 18:26:48",
-      "gender": "男性",
-      "age_group": "30代"
     },
     {
       "account_id": "77744a68-a061-707a-f3bd-0f1434d77eaa",

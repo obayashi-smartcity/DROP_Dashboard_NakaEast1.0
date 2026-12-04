@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-04T01:24:37.962555+00:00",
+    "generated_at": "2026-12-04T01:29:57.835352+00:00",
     "latest_timestamp": "2026-12-02 09:56:36",
     "period": {
       "start": "2026-10-17",
@@ -10,7 +10,7 @@
   },
   "summary": {
     "registration_count": 61,
-    "drop_count": 24
+    "drop_count": 20
   },
   "registrations": [
     {
@@ -676,16 +676,6 @@
       "longitude": 135.502298
     },
     {
-      "posted_at": "2026-10-20 19:12:31.362",
-      "account_id": "37d40a38-9041-7049-eb96-c7b515e13a3c",
-      "nickname": "ジョニー",
-      "sentence": "鼻のアップで失礼します こちら現場の鼻です 本犬は真剣です 嗅ぐことに人生を捧ぐ 鼻だけで飯食ってます",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/bc4b172e-16db-4f95-815f-eab3a7873a09.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/bc4b172e-16db-4f95-815f-eab3a7873a09_thumbnail.jpeg",
-      "latitude": 34.69401555635586,
-      "longitude": 135.50179517355775
-    },
-    {
       "posted_at": "2026-10-24 14:25:21.024",
       "account_id": "47b48a18-8031-70f9-7b9d-0130450a7e08",
       "nickname": "furucchi",
@@ -766,16 +756,6 @@
       "longitude": 135.508654232189
     },
     {
-      "posted_at": "2026-11-03 18:07:04.920",
-      "account_id": "e764daf8-6031-705d-87fa-4655cb7824fb",
-      "nickname": "しおりん",
-      "sentence": "おしゃれ かわいい きれい バラ園 黒い鳥",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/e981ac99-1f41-481b-9fd4-84abb8f8d685.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/e981ac99-1f41-481b-9fd4-84abb8f8d685_thumbnail.jpeg",
-      "latitude": 34.69244444444444,
-      "longitude": 135.5074138888889
-    },
-    {
       "posted_at": "2026-11-03 18:07:22.083",
       "account_id": "07d4bae8-0031-7011-c9df-de72644e6ca3",
       "nickname": "ふみ",
@@ -844,26 +824,6 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/a8189741-2995-404a-a03b-2ccb6fc34a31_thumbnail.jpeg",
       "latitude": 34.69177571459576,
       "longitude": 135.507851431162
-    },
-    {
-      "posted_at": "2026-11-20 18:52:21.654",
-      "account_id": "47f40a38-2011-70a0-2344-9f3875d5c18d",
-      "nickname": "ゆーすけ",
-      "sentence": "きょうは 職場の みんなで B面を みつけたい",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/645fe2df-7278-4b55-a44d-32ed02e9d333.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/645fe2df-7278-4b55-a44d-32ed02e9d333_thumbnail.jpeg",
-      "latitude": 35.63067741461803,
-      "longitude": 139.74132567167854
-    },
-    {
-      "posted_at": "2026-11-30 18:28:02.966",
-      "account_id": "77745a88-a0c1-7026-70ae-7232703402ce",
-      "nickname": "futurekzono",
-      "sentence": "test1 test2   test5",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/3245603b-70bd-4bfe-959a-2defbaa483c0.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/3245603b-70bd-4bfe-959a-2defbaa483c0_thumbnail.jpeg",
-      "latitude": 34.69175694890162,
-      "longitude": 135.50661940773833
     }
   ]
 }

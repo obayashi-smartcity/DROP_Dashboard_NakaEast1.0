@@ -71,6 +71,7 @@ def prepare_data(
             "post_dated_at",
             "sentence",
             "account_id",
+            "open_range",
             "latitude",
             "longitude",
         },
@@ -123,6 +124,8 @@ def prepare_data(
     for row_number, row in enumerate(drops_rows, start=2):
         account_id = row["account_id"].strip()
         if account_id in operation_member_ids:
+            continue
+        if row["open_range"].strip() not in {"001", "1"}:
             continue
         if row["post_collab_event_name"] != EVENT_ID:
             continue

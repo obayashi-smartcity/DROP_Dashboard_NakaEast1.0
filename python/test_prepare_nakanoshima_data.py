@@ -25,6 +25,7 @@ DROP_COLUMNS = [
     "post_dated_at",
     "sentence",
     "account_id",
+    "open_range",
     "image_file_path",
     "image_file_path_thumbnail",
     "latitude",
@@ -114,6 +115,7 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "post_dated_at": "2026-10-17 09:00:00",
                     "sentence": "<script>alert(1)</script>",
                     "account_id": "duplicate",
+                    "open_range": "001",
                     "image_file_path": "https://private.invalid/image.jpg",
                     "image_file_path_thumbnail": "https://private.invalid/image_thumbnail.jpg",
                     "latitude": "34.7",
@@ -126,6 +128,7 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "post_dated_at": "2026-10-18 09:00:00",
                     "sentence": "Do not include",
                     "account_id": "unknown",
+                    "open_range": "001",
                     "image_file_path": "",
                     "image_file_path_thumbnail": "",
                     "latitude": "",
@@ -138,7 +141,34 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "post_dated_at": "2026-11-02 09:00:00",
                     "sentence": "Do not include operation-member post",
                     "account_id": "operation-member",
+                    "open_range": "001",
                     "image_file_path": "https://private.invalid/operation-member.jpg",
+                    "image_file_path_thumbnail": "",
+                    "latitude": "34.7",
+                    "longitude": "135.5",
+                },
+                {
+                    "artwork_id": "private-post",
+                    "tenant": "nakanoshima",
+                    "post_collab_event_name": "nakanoshima",
+                    "post_dated_at": "2026-11-03 09:00:00",
+                    "sentence": "Do not include private post",
+                    "account_id": "duplicate",
+                    "open_range": "002",
+                    "image_file_path": "https://private.invalid/private.jpg",
+                    "image_file_path_thumbnail": "",
+                    "latitude": "34.7",
+                    "longitude": "135.5",
+                },
+                {
+                    "artwork_id": "private-post-numeric",
+                    "tenant": "nakanoshima",
+                    "post_collab_event_name": "nakanoshima",
+                    "post_dated_at": "2026-11-04 09:00:00",
+                    "sentence": "Do not include numeric private post",
+                    "account_id": "duplicate",
+                    "open_range": "2",
+                    "image_file_path": "https://private.invalid/private-numeric.jpg",
                     "image_file_path_thumbnail": "",
                     "latitude": "34.7",
                     "longitude": "135.5",
@@ -150,6 +180,7 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "post_dated_at": "2026-10-18 09:00:00",
                     "sentence": "Do not include",
                     "account_id": "duplicate",
+                    "open_range": "001",
                     "image_file_path": "",
                     "image_file_path_thumbnail": "",
                     "latitude": "",
@@ -183,6 +214,20 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
         self.assertNotIn("not-registered", json.dumps(payload))
         self.assertNotIn("operation-member", json.dumps(payload))
         self.assertNotIn("Do not include operation-member post", json.dumps(payload))
+        self.assertNotIn("private-post", json.dumps(payload))
+        self.assertNotIn("private post", json.dumps(payload))
+
+    def test_numeric_public_open_range_is_included(self) -> None:
+        self.build_data()
+        with self.drops_csv.open(encoding="utf-8", newline="") as source:
+            rows = list(csv.DictReader(source))
+        rows[0]["open_range"] = "1"
+        self.write_csv(self.drops_csv, DROP_COLUMNS, rows)
+
+        payload = prepare_data(self.users_csv, self.drops_csv)
+
+        self.assertEqual(payload["summary"]["drop_count"], 1)
+        self.assertEqual(payload["drops"][0]["account_id"], "duplicate")
 
     def test_public_payload_includes_approved_attributes_images_and_coordinates(self) -> None:
         serialized = json.dumps(self.build_data())

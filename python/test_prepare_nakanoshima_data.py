@@ -8,7 +8,16 @@ from pathlib import Path
 from prepare_nakanoshima_data import prepare_data
 
 
-USER_COLUMNS = ["account_id", "account_name", "created_at", "inflow_event_id", "gender", "age_group", "del_flg"]
+USER_COLUMNS = [
+    "account_id",
+    "account_name",
+    "created_at",
+    "inflow_event_id",
+    "gender",
+    "age_group",
+    "del_flg",
+    "is_operation_member",
+]
 DROP_COLUMNS = [
     "artwork_id",
     "tenant",
@@ -50,6 +59,7 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "gender": "男性",
                     "age_group": "40代",
                     "del_flg": "False",
+                    "is_operation_member": "False",
                 },
                 {
                     "account_id": "duplicate",
@@ -59,6 +69,7 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "gender": "女性",
                     "age_group": "30代",
                     "del_flg": "True",
+                    "is_operation_member": "False",
                 },
                 {
                     "account_id": "duplicate",
@@ -68,6 +79,17 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "gender": "女性",
                     "age_group": "30代",
                     "del_flg": "True",
+                    "is_operation_member": "False",
+                },
+                {
+                    "account_id": "operation-member",
+                    "account_name": "Operation Member",
+                    "created_at": "2026-11-01 12:00:00",
+                    "inflow_event_id": "nakanoshima",
+                    "gender": "男性",
+                    "age_group": "40代",
+                    "del_flg": "False",
+                    "is_operation_member": " TRUE ",
                 },
                 {
                     "account_id": "other-event",
@@ -77,6 +99,7 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "gender": "無回答",
                     "age_group": "",
                     "del_flg": "False",
+                    "is_operation_member": "False",
                 },
             ],
         )
@@ -107,6 +130,18 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "image_file_path_thumbnail": "",
                     "latitude": "",
                     "longitude": "",
+                },
+                {
+                    "artwork_id": "operation-member-post",
+                    "tenant": "nakanoshima",
+                    "post_collab_event_name": "nakanoshima",
+                    "post_dated_at": "2026-11-02 09:00:00",
+                    "sentence": "Do not include operation-member post",
+                    "account_id": "operation-member",
+                    "image_file_path": "https://private.invalid/operation-member.jpg",
+                    "image_file_path_thumbnail": "",
+                    "latitude": "34.7",
+                    "longitude": "135.5",
                 },
                 {
                     "artwork_id": "other-event-post",
@@ -144,7 +179,10 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
         self.assertEqual(payload["drops"][0]["image_file_path"], "https://private.invalid/image.jpg")
         self.assertEqual(payload["drops"][0]["image_file_path_thumbnail"], "https://private.invalid/image_thumbnail.jpg")
         self.assertEqual(payload["meta"]["latest_timestamp"], "2026-10-17 09:00:00")
+        self.assertEqual(payload["meta"]["period"]["end"], "2026-10-17")
         self.assertNotIn("not-registered", json.dumps(payload))
+        self.assertNotIn("operation-member", json.dumps(payload))
+        self.assertNotIn("Do not include operation-member post", json.dumps(payload))
 
     def test_public_payload_includes_approved_attributes_images_and_coordinates(self) -> None:
         serialized = json.dumps(self.build_data())

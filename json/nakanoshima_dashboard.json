@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-04T00:22:04.572838+00:00",
+    "generated_at": "2026-12-04T01:24:37.962555+00:00",
     "latest_timestamp": "2026-12-02 09:56:36",
     "period": {
       "start": "2026-10-17",
@@ -9,8 +9,8 @@
     }
   },
   "summary": {
-    "registration_count": 62,
-    "drop_count": 31
+    "registration_count": 61,
+    "drop_count": 24
   },
   "registrations": [
     {
@@ -185,13 +185,6 @@
         "a",
         "a",
         "futurekzono"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "count": 1,
-      "nicknames": [
-        "Tanker"
       ]
     },
     {
@@ -624,13 +617,6 @@
       "age_group": "30代"
     },
     {
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "created_at": "2026-12-01 09:42:47",
-      "gender": "男性",
-      "age_group": "30代"
-    },
-    {
       "account_id": "77744a68-a061-707a-f3bd-0f1434d77eaa",
       "nickname": "Sora888",
       "created_at": "2026-12-02 09:56:36",
@@ -730,16 +716,6 @@
       "longitude": 135.50875675314052
     },
     {
-      "posted_at": "2026-10-24 17:25:18.319",
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "sentence": "音と光の動きがリンクしてると それだけで気持ちよくなる 音と光だけ、それだけなのに 贅沢な演出を体感できる すてきな展覧会！アートエリアB1",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/4a482556-f878-46eb-8d2a-fedcb50b671c.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/4a482556-f878-46eb-8d2a-fedcb50b671c_thumbnail.jpeg",
-      "latitude": 34.69307222222222,
-      "longitude": 135.50512777777777
-    },
-    {
       "posted_at": "2026-10-28 12:59:43.028",
       "account_id": "97d4dab8-7081-70f5-a187-8d8325a94df8",
       "nickname": "べ",
@@ -828,66 +804,6 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/4b55b059-d067-43a3-a6ba-c503d6ff71f1_thumbnail.jpeg",
       "latitude": 34.692274999999995,
       "longitude": 135.50866666666667
-    },
-    {
-      "posted_at": "2026-11-10 18:26:09.015",
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "sentence": "街中でたまたま見つけた 堺筋まちかど写真展のポスター 「これ、見に行ってみよう」と思った瞬間、 バラバラだった今日の予定が ひとつにつながりました！",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/14495f6e-e738-4840-bc1f-b4ffdba8cc63.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/14495f6e-e738-4840-bc1f-b4ffdba8cc63_thumbnail.jpeg",
-      "latitude": 34.68937898934333,
-      "longitude": 135.50893386855256
-    },
-    {
-      "posted_at": "2026-11-10 18:28:44.150",
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "sentence": "もっちりとした太麺を フライパンで香ばしく炒める 焼きスパゲッティ専門店「Homies」 食べ応えも十分で 疲れてる日のチャージに最高！",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/0cd5ca31-20d4-4314-84c5-599044df528c.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/0cd5ca31-20d4-4314-84c5-599044df528c_thumbnail.jpeg",
-      "latitude": 34.68600050178221,
-      "longitude": 135.5115552222345
-    },
-    {
-      "posted_at": "2026-11-10 18:31:11.057",
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "sentence": "寒い日に選んだのはクリームスパゲッティ オリーブオイルと粗挽きコショウがアクセント ほうれん草、玉ねぎ、ベーコンに ハッシュドポテトをトッピング 全部が相性抜群の最高の組み合わせ！",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/d589bc95-7495-485f-a2f9-a8eef6dc7d13.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/d589bc95-7495-485f-a2f9-a8eef6dc7d13_thumbnail.jpeg",
-      "latitude": 34.68594068680491,
-      "longitude": 135.51143143334423
-    },
-    {
-      "posted_at": "2026-11-10 18:33:59.196",
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "sentence": "「堺筋まちかど写真展」の 会場になっている 大阪証券取引所 正面から建物を見上げると 歴史を感じる堂々とした佇まい",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/2dad309f-13ef-42c0-9a8d-39577d12fcf3.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/2dad309f-13ef-42c0-9a8d-39577d12fcf3_thumbnail.jpeg",
-      "latitude": 34.691689576707354,
-      "longitude": 135.5067882515676
-    },
-    {
-      "posted_at": "2026-11-10 18:36:30.197",
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "sentence": "堺筋まちかど写真展 来場者が付箋にコメントを書いて パネルに貼ることができる みんなのコメントが 解説になっていて、めちゃ面白い！",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/2e24edb5-f0d3-4360-aada-9adcd9b13644.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/2e24edb5-f0d3-4360-aada-9adcd9b13644_thumbnail.jpeg",
-      "latitude": 34.69150919622261,
-      "longitude": 135.50694346196892
-    },
-    {
-      "posted_at": "2026-11-10 18:38:17.913",
-      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
-      "nickname": "Tanker",
-      "sentence": "長距離を走った後の身体を 指圧マッサージでしっかりケア リカバリーデイの締めくくり！",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/4563ab0d-16ed-418d-937a-3761c5c211f6.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/4563ab0d-16ed-418d-937a-3761c5c211f6_thumbnail.jpeg",
-      "latitude": 34.683555825958464,
-      "longitude": 135.51140849613518
     },
     {
       "posted_at": "2026-11-12 13:13:02.459",

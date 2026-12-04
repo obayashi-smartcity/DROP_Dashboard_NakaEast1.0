@@ -52,7 +52,15 @@ def prepare_data(
 ) -> dict[str, Any]:
     users_rows = read_csv(
         users_csv,
-        {"account_id", "account_name", "created_at", "inflow_event_id", "gender", "age_group"},
+        {
+            "account_id",
+            "account_name",
+            "created_at",
+            "inflow_event_id",
+            "gender",
+            "age_group",
+            "is_operation_member",
+        },
     )
     drops_rows = read_csv(
         drops_csv,
@@ -69,15 +77,23 @@ def prepare_data(
     )
 
     users_by_id: dict[str, dict[str, str]] = {}
+    operation_member_ids = {
+        row["account_id"].strip()
+        for row in users_rows
+        if row["account_id"].strip()
+        and row["is_operation_member"].strip().casefold() == "true"
+    }
     for row_number, row in enumerate(users_rows, start=2):
+        account_id = row["account_id"].strip()
+        if not account_id:
+            raise ValueError(f"{users_csv}: missing account_id at row {row_number}")
+        if account_id in operation_member_ids:
+            continue
         if row["inflow_event_id"] != EVENT_ID:
             continue
         created_date = parse_row_date(row["created_at"], users_csv, row_number)
         if created_date < START_DATE:
             continue
-        account_id = row["account_id"].strip()
-        if not account_id:
-            raise ValueError(f"{users_csv}: missing account_id at row {row_number}")
         existing = users_by_id.get(account_id)
         if existing is None or row["created_at"] < existing["created_at"]:
             users_by_id[account_id] = row
@@ -105,6 +121,9 @@ def prepare_data(
     eligible_drops: list[dict[str, str]] = []
     seen_artwork_ids: set[str] = set()
     for row_number, row in enumerate(drops_rows, start=2):
+        account_id = row["account_id"].strip()
+        if account_id in operation_member_ids:
+            continue
         if row["post_collab_event_name"] != EVENT_ID:
             continue
         posted_date = parse_row_date(row["post_dated_at"], drops_csv, row_number)
@@ -115,7 +134,6 @@ def prepare_data(
                 f"{drops_csv}: tenant mismatch at row {row_number}: {row['tenant']!r}"
             )
         artwork_id = row["artwork_id"].strip()
-        account_id = row["account_id"].strip()
         if not artwork_id:
             raise ValueError(f"{drops_csv}: missing artwork_id at row {row_number}")
         if artwork_id in seen_artwork_ids:

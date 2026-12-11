@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-11T08:04:53.600214+00:00",
+    "generated_at": "2026-12-11T08:39:35.125812+00:00",
     "latest_timestamp": "2026-12-10 20:31:47",
     "period": {
       "start": "2026-10-17",
@@ -9,8 +9,8 @@
     }
   },
   "summary": {
-    "registration_count": 60,
-    "drop_count": 30
+    "registration_count": 59,
+    "drop_count": 20
   },
   "registrations": [
     {
@@ -190,10 +190,9 @@
     },
     {
       "date": "2026-12-07",
-      "count": 2,
+      "count": 1,
       "nicknames": [
-        "あのね",
-        "さんざんゴゴ"
+        "あのね"
       ]
     },
     {
@@ -599,13 +598,6 @@
       "age_group": "30代"
     },
     {
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "created_at": "2026-12-07 09:03:43",
-      "gender": "無回答",
-      "age_group": "30代"
-    },
-    {
       "account_id": "57e4faa8-7031-7065-695a-778c4e515a03",
       "nickname": "あのね",
       "created_at": "2026-12-07 16:26:15",
@@ -824,106 +816,6 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/a8189741-2995-404a-a03b-2ccb6fc34a31_thumbnail.jpeg",
       "latitude": 34.69177571459576,
       "longitude": 135.507851431162
-    },
-    {
-      "posted_at": "2026-12-07 09:10:42.274",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "長い1日が終わった。疲れた！ 国立国際美術館もうっすら灯りを残すのみ。 「ワシも頑張った、ぼちぼちおしまい、 また明日。」って勢いの落ちた炭のように 同調してくれているよう。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/272af625-ec38-4ec2-9afd-59e8ddb1f4b8.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/272af625-ec38-4ec2-9afd-59e8ddb1f4b8_thumbnail.jpeg",
-      "latitude": 34.691383576461035,
-      "longitude": 135.49242321314543
-    },
-    {
-      "posted_at": "2026-12-07 13:21:57.772",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "関電ビルの敷地がキラキラ。企業のビルが クリスマスのイルミネーションするのって、 何のため？ 合理的ではないから、 嬉しくなる。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/79df1083-b325-4374-b122-aba0d41f507f.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/79df1083-b325-4374-b122-aba0d41f507f_thumbnail.jpeg",
-      "latitude": 34.6924119529968,
-      "longitude": 135.4922681916101
-    },
-    {
-      "posted_at": "2026-12-07 13:25:22.263",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "私たちにとってはただの通り道。 でも、この2人には、大切な時間を過ごす場所。 わざわざ「ここに行こう」とは言わなくても、 通りがかった時に［ちょっと座る？」 と誘える場所になっている。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/596988cc-a71c-4730-83f3-889c3d32476d.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/596988cc-a71c-4730-83f3-889c3d32476d_thumbnail.jpeg",
-      "latitude": 34.69264656267489,
-      "longitude": 135.49180501159873
-    },
-    {
-      "posted_at": "2026-12-07 13:28:02.289",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "大阪中之島美術館のお庭もクリスマスイルミ。 坂道の街路樹に取り付けられた光が 立体的でキレイだなと思っていたら、 奥のSHIP'S CATがラスボスだった。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/f419433a-2f6b-4f77-8927-2a04ea052995.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/f419433a-2f6b-4f77-8927-2a04ea052995_thumbnail.jpeg",
-      "latitude": 34.693304245456524,
-      "longitude": 135.4913495999047
-    },
-    {
-      "posted_at": "2026-12-07 13:30:22.605",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "魔界？お化け屋敷？ 木々を照らす灯りが怪しすぎる。 写真撮る人多数！ アクセントには抜群だ。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/8ea8ea34-cfd9-49ea-8b25-dcbdf85e0d8c.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/8ea8ea34-cfd9-49ea-8b25-dcbdf85e0d8c_thumbnail.jpeg",
-      "latitude": 34.69341543144728,
-      "longitude": 135.4915713866147
-    },
-    {
-      "posted_at": "2026-12-07 13:31:59.488",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "ホントにカッコいい！！ ダイビル本館のライトアップ。 毎日でも眺めてたい。 照らされるレンガの表情には 歴史を感じさせる落ち着きがある。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/841df1f6-b994-4183-b9b4-a9796456f431.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/841df1f6-b994-4183-b9b4-a9796456f431_thumbnail.jpeg",
-      "latitude": 34.69343676796679,
-      "longitude": 135.49222589332638
-    },
-    {
-      "posted_at": "2026-12-07 13:33:59.138",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "外が真っ暗なのに、建物の ガラス張りの中が明るくて楽しそうなのは、 クリスマスだな、って思う。 私も早くあっち側に行きたい。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/a7e46e71-cd51-4d25-87b0-e766b6c15f08.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/a7e46e71-cd51-4d25-87b0-e766b6c15f08_thumbnail.jpeg",
-      "latitude": 34.69363392498003,
-      "longitude": 135.49273180343684
-    },
-    {
-      "posted_at": "2026-12-07 13:36:27.524",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "オフィスビルの5m級のクリスマスツリー 設置するのは、どんな会議で決まったのだろう。 「いったいどんなメリットがあるのか！？」 とか世知辛いこと言う人いなかったんだろうな。 優しい世界だ。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/bbe30b73-3960-4b65-bf9d-ea53c615f768.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/bbe30b73-3960-4b65-bf9d-ea53c615f768_thumbnail.jpeg",
-      "latitude": 34.693700877359475,
-      "longitude": 135.49406043498266
-    },
-    {
-      "posted_at": "2026-12-07 14:37:11.270",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "キテミテ中之島2026、渡辺橋駅構内。 インスタレーション作品もさることながら、 「乗り降りする」と言う鉄道駅を ここまで解放してきた長年の積み重ねに 地域共生の覚悟すら感じた。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/beb82b19-a770-4326-b3ec-3c98de9f6a73.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/beb82b19-a770-4326-b3ec-3c98de9f6a73_thumbnail.jpeg",
-      "latitude": 34.693955306205254,
-      "longitude": 135.49423606920854
-    },
-    {
-      "posted_at": "2026-12-07 16:36:23.367",
-      "account_id": "c7c46ab8-60d1-70c9-570c-08eec6125f28",
-      "nickname": "さんざんゴゴ",
-      "sentence": "電車を待ちながら荷物を整える。 ハタから見たら、なんて浮かれた奴なんだ。  ダイビル本館でお買い物。 今日の戦利品、とでも言おうか。",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/22e62fa8-8076-4977-9eb6-ad01bfbddd6a.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/22e62fa8-8076-4977-9eb6-ad01bfbddd6a_thumbnail.jpeg",
-      "latitude": 34.69442166858664,
-      "longitude": 135.49518628217905
     },
     {
       "posted_at": "2026-12-10 16:26:34.757",

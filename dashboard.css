@@ -205,6 +205,14 @@ h1 {
 .user-time { color: var(--muted); font-family: var(--font-body); font-size: 10px; white-space: nowrap; }
 .user-nickname { min-width: 0; overflow-wrap: anywhere; }
 .user-attribute { color: var(--muted); font-size: 11px; }
+.posting-account-table { width: 100%; padding: 0 24px 12px; border-spacing: 0; table-layout: fixed; font-family: var(--font-jp); font-size: 12px; text-align: left; }
+.posting-account-table th, .posting-account-table td { padding: 12px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.posting-account-table th { color: var(--muted); font-size: 10px; font-weight: 500; }
+.posting-account-table th:first-child, .posting-account-table td:first-child { width: 40%; padding-right: 12px; }
+.posting-account-table th:nth-child(2), .posting-account-table td:nth-child(2),
+.posting-account-table th:nth-child(3), .posting-account-table td:nth-child(3) { width: 20%; }
+.posting-account-table th:last-child, .posting-account-table td:last-child { width: 20%; text-align: right; }
+.posting-count { font-family: var(--font-body); font-variant-numeric: tabular-nums; }
 .map-frame { height: min(62vh, 590px); min-height: 340px; margin: 0 12px; background: #e9edeb; }
 #post-map { width: 100%; height: 100%; background: #e9edeb; }
 .map-note { margin: 0; padding: 11px 24px 16px; color: var(--muted); font-size: 10px; }
@@ -273,6 +281,7 @@ h1 {
   .daily-list { grid-template-columns: 1fr; }
   .daily-row { grid-template-columns: 91px minmax(0, 1fr) 24px; gap: 8px; }
   .user-list, .drop-list { padding-right: 16px; padding-left: 16px; }
+  .posting-account-table { padding-right: 16px; padding-left: 16px; font-size: 11px; }
   .user-row { grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; }
   .user-time { grid-column: 1 / -1; }
   .user-attribute { text-align: right; }

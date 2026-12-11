@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f2">
+  <title>投稿アカウント | 中之島EASTよりみちPROJECT 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="dashboard-data.js" defer></script>
+  <script src="posting-accounts.js" defer></script>
+</head>
+<body>
+  <div class="dashboard-layout">
+    <aside class="sidebar" aria-label="ダッシュボードメニュー">
+      <a class="brand" href="index.html" aria-label="DROP 中之島EASTよりみちPROJECT 2026サマリー">
+        <span class="brand-name">DROP<span>.</span></span>
+        <span class="brand-subtitle">NAKANOSHIMA</span>
+      </a>
+      <nav class="nav-group" aria-label="Dashboards">
+        <p class="nav-caption">Dashboards</p>
+        <a class="nav-link" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V3"/></svg>Summary</a>
+        <a class="nav-link" href="users.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-3.5 3.5-5.2 7-5.2s6 1.7 7 5.2"/></svg>アカウント登録</a>
+        <a class="nav-link active" href="posting-accounts.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c1-3.5 3.5-5.2 7-5.2 2 0 3.7.6 5 1.8M16 11l2 2 4-4"/></svg>投稿アカウント</a>
+        <a class="nav-link" href="drops.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4-5 2v13l5-2 6 2 5-2V4l-5 2-6-2Zm0 0v13m6-11v13"/></svg>投稿</a>
+      </nav>
+    </aside>
+
+    <div class="main-column">
+      <header class="masthead">
+        <span class="page-context">POSTING ACCOUNTS</span>
+        <div class="data-status" id="data-status" role="status" aria-live="polite"><span class="status-dot" aria-hidden="true"></span><span>latest timestamp:</span><time id="latest-timestamp">—</time></div>
+      </header>
+
+      <main class="page">
+        <section class="intro" aria-labelledby="page-title">
+          <div><p class="eyebrow">POSTING USERS</p><h1 id="page-title">投稿アカウント</h1></div>
+          <p class="period" id="period">対象期間を読み込み中</p>
+        </section>
+
+        <section class="metrics" aria-label="投稿アカウント概要">
+          <article class="metric metric-signups"><span class="metric-label">投稿ユーザー</span><strong class="metric-value" id="posting-user-count">—</strong><span class="metric-unit">人</span></article>
+          <article class="metric metric-drops"><span class="metric-label">投稿数</span><strong class="metric-value" id="posting-count">—</strong><span class="metric-unit">件</span></article>
+        </section>
+
+        <section class="section" aria-labelledby="posting-accounts-title">
+          <div class="section-heading">
+            <div><p class="eyebrow">POSTING ACCOUNT LIST</p><h2 id="posting-accounts-title">投稿アカウント一覧</h2></div>
+            <span class="section-note" id="posting-account-list-count"></span>
+          </div>
+          <table class="posting-account-table">
+            <thead><tr><th scope="col">名前</th><th scope="col">年代</th><th scope="col">性別</th><th scope="col">投稿数</th></tr></thead>
+            <tbody id="posting-account-list" aria-live="polite"></tbody>
+          </table>
+        </section>
+
+        <p class="load-message" id="load-message" hidden></p>
+        <footer class="page-footer">JSON生成日時 <time id="generated-at">—</time></footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

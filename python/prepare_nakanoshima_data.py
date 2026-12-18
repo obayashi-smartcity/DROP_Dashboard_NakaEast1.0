@@ -11,6 +11,7 @@ START_DATE = date(2026, 10, 17)
 EVENT_ID = "nakanoshima"
 SCHEMA_VERSION = 1
 JAPAN_TIME_ZONE = timezone(timedelta(hours=9))
+IGNORE_FILE = Path(__file__).resolve().parent.parent / "json" / "nakanoshima_dashboard_ignore.json"
 
 
 def read_csv(path: Path, required_columns: set[str]) -> list[dict[str, str]]:
@@ -20,6 +21,18 @@ def read_csv(path: Path, required_columns: set[str]) -> list[dict[str, str]]:
         if missing_columns:
             raise ValueError(f"{path} is missing columns: {', '.join(sorted(missing_columns))}")
         return list(reader)
+
+
+def read_ignored_account_ids(path: Path) -> set[str]:
+    with path.open(encoding="utf-8") as source:
+        payload = json.load(source)
+    account_ids = payload.get("ignored_account_ids") if isinstance(payload, dict) else None
+    if not isinstance(account_ids, list) or any(
+        not isinstance(account_id, str) or not account_id.strip()
+        for account_id in account_ids
+    ):
+        raise ValueError(f"{path}: 'ignored_account_ids' must be an array of non-empty strings")
+    return {account_id.strip() for account_id in account_ids}
 
 
 def parse_row_date(value: str, path: Path, row_number: int) -> date:
@@ -49,7 +62,11 @@ def prepare_data(
     users_csv: Path,
     drops_csv: Path,
     generated_at: datetime | None = None,
+    ignored_account_ids: set[str] | None = None,
 ) -> dict[str, Any]:
+    ignored_account_ids = {
+        account_id.strip() for account_id in (ignored_account_ids or set())
+    }
     users_rows = read_csv(
         users_csv,
         {
@@ -88,7 +105,7 @@ def prepare_data(
         account_id = row["account_id"].strip()
         if not account_id:
             raise ValueError(f"{users_csv}: missing account_id at row {row_number}")
-        if account_id in operation_member_ids:
+        if account_id in operation_member_ids or account_id in ignored_account_ids:
             continue
         if row["inflow_event_id"] != EVENT_ID:
             continue
@@ -123,7 +140,7 @@ def prepare_data(
     seen_artwork_ids: set[str] = set()
     for row_number, row in enumerate(drops_rows, start=2):
         account_id = row["account_id"].strip()
-        if account_id in operation_member_ids:
+        if account_id in operation_member_ids or account_id in ignored_account_ids:
             continue
         if row["open_range"].strip() not in {"001", "1"}:
             continue
@@ -206,7 +223,12 @@ def main() -> None:
     parser.add_argument("--output", required=True, type=Path)
     arguments = parser.parse_args()
 
-    payload = prepare_data(arguments.users_csv, arguments.drops_csv)
+    ignored_account_ids = read_ignored_account_ids(IGNORE_FILE)
+    payload = prepare_data(
+        arguments.users_csv,
+        arguments.drops_csv,
+        ignored_account_ids=ignored_account_ids,
+    )
     arguments.output.parent.mkdir(parents=True, exist_ok=True)
     arguments.output.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"

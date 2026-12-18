@@ -229,6 +229,56 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
         self.assertEqual(payload["summary"]["drop_count"], 1)
         self.assertEqual(payload["drops"][0]["account_id"], "duplicate")
 
+    def test_ignored_account_is_removed_from_all_dashboard_data(self) -> None:
+        self.build_data()
+        with self.users_csv.open(encoding="utf-8", newline="") as source:
+            users = list(csv.DictReader(source))
+        users.append(
+            {
+                "account_id": "visible",
+                "account_name": "Visible User",
+                "created_at": "2026-11-01 12:00:00",
+                "inflow_event_id": "nakanoshima",
+                "gender": "男性",
+                "age_group": "40代",
+                "del_flg": "False",
+                "is_operation_member": "False",
+            }
+        )
+        self.write_csv(self.users_csv, USER_COLUMNS, users)
+
+        with self.drops_csv.open(encoding="utf-8", newline="") as source:
+            drops = list(csv.DictReader(source))
+        drops.append(
+            {
+                "artwork_id": "visible-post",
+                "tenant": "nakanoshima",
+                "post_collab_event_name": "nakanoshima",
+                "post_dated_at": "2026-11-05 09:00:00",
+                "sentence": "Visible post",
+                "account_id": "visible",
+                "open_range": "001",
+                "image_file_path": "",
+                "image_file_path_thumbnail": "",
+                "latitude": "34.7",
+                "longitude": "135.5",
+            }
+        )
+        self.write_csv(self.drops_csv, DROP_COLUMNS, drops)
+
+        payload = prepare_data(
+            self.users_csv,
+            self.drops_csv,
+            ignored_account_ids={" duplicate "},
+        )
+
+        self.assertEqual(payload["summary"], {"registration_count": 1, "drop_count": 1})
+        self.assertEqual([user["account_id"] for user in payload["users"]], ["visible"])
+        self.assertEqual([drop["account_id"] for drop in payload["drops"]], ["visible"])
+        self.assertEqual(payload["registrations"][0]["nicknames"], ["Visible User"])
+        self.assertNotIn("duplicate", json.dumps(payload))
+        self.assertNotIn("First Nick", json.dumps(payload))
+
     def test_public_payload_includes_approved_attributes_images_and_coordinates(self) -> None:
         serialized = json.dumps(self.build_data())
 

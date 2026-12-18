@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-18T00:22:11.040788+00:00",
+    "generated_at": "2026-12-18T02:13:34.107857+00:00",
     "latest_timestamp": "2026-12-17 14:34:34",
     "period": {
       "start": "2026-10-17",
@@ -9,8 +9,8 @@
     }
   },
   "summary": {
-    "registration_count": 67,
-    "drop_count": 28
+    "registration_count": 66,
+    "drop_count": 25
   },
   "registrations": [
     {
@@ -242,10 +242,9 @@
     },
     {
       "date": "2026-12-17",
-      "count": 2,
+      "count": 1,
       "nicknames": [
-        "tomo",
-        "ごま和田萬 萬次郎蔵"
+        "tomo"
       ]
     }
   ],
@@ -706,13 +705,6 @@
       "age_group": "30代"
     },
     {
-      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
-      "nickname": "ごま和田萬 萬次郎蔵",
-      "created_at": "2026-12-17 14:01:01",
-      "gender": "無回答",
-      "age_group": "50代"
-    },
-    {
       "account_id": "87443a68-a021-7052-6c5e-3e411e39063f",
       "nickname": "tomo",
       "created_at": "2026-12-17 14:34:34",
@@ -882,26 +874,6 @@
       "longitude": 135.50866666666667
     },
     {
-      "posted_at": "2026-11-10 14:44:30.173",
-      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
-      "nickname": "ごま和田萬 萬次郎蔵",
-      "sentence": "おにぎりランチ♪ 暖かい店内でほっこりランチ。 無性に食べたくなるおにぎり。 心までほっこりする美味しさです！",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/fbe16984-cc3d-46ee-aabc-8281f69912de.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/fbe16984-cc3d-46ee-aabc-8281f69912de_thumbnail.jpeg",
-      "latitude": 34.69307909292992,
-      "longitude": 135.51118731998838
-    },
-    {
-      "posted_at": "2026-11-13 10:54:20.041",
-      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
-      "nickname": "ごま和田萬 萬次郎蔵",
-      "sentence": "萬次郎蔵でお買い物 さっぱりとポン酢、お野菜入れて担々麺、 ごま鍋もいいな♪ どれを選んでも七味をパラッとひとふり！ 今日は何を食べようかな？",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/d57d9426-13a6-4f9b-89f9-ea9dbc19d9df.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/d57d9426-13a6-4f9b-89f9-ea9dbc19d9df_thumbnail.jpeg",
-      "latitude": 34.69306868055685,
-      "longitude": 135.51119450679062
-    },
-    {
       "posted_at": "2026-11-13 12:45:52.871",
       "account_id": "57848a18-c071-7052-75eb-3c458933b28d",
       "nickname": "くふ",
@@ -990,16 +962,6 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/18ab8ad3-bddd-4832-9007-87cd21c202b9_thumbnail.jpeg",
       "latitude": 34.6915628550548,
       "longitude": 135.50682206117335
-    },
-    {
-      "posted_at": "2026-12-17 14:28:31.742",
-      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
-      "nickname": "ごま和田萬 萬次郎蔵",
-      "sentence": "先日のビビンバランチ♪ お野菜たっぷりで、体の中から元気チャージ！！ 彩りもよくて、おいしくいただきましたー さて、次はイルアエルで何を食べようかな～ 楽しみ！",
-      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b0092b08-be13-410d-a15d-3d3031d13f90.jpeg",
-      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b0092b08-be13-410d-a15d-3d3031d13f90_thumbnail.jpeg",
-      "latitude": 34.69303863630445,
-      "longitude": 135.51118004348515
     }
   ]
 }

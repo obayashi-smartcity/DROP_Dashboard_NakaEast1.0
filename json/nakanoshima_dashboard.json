@@ -1,16 +1,16 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-11T08:39:35.125812+00:00",
-    "latest_timestamp": "2026-12-10 20:31:47",
+    "generated_at": "2026-12-18T00:22:11.040788+00:00",
+    "latest_timestamp": "2026-12-17 14:34:34",
     "period": {
       "start": "2026-10-17",
-      "end": "2026-12-10"
+      "end": "2026-12-17"
     }
   },
   "summary": {
-    "registration_count": 59,
-    "drop_count": 20
+    "registration_count": 67,
+    "drop_count": 28
   },
   "registrations": [
     {
@@ -208,6 +208,44 @@
       "nicknames": [
         "ハムちゃん",
         "ミナヅキ"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "count": 1,
+      "nicknames": [
+        "ゆかさん"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "count": 1,
+      "nicknames": [
+        "TEN."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "count": 3,
+      "nicknames": [
+        "Ku---",
+        "Mokayama",
+        "たかやまん"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "count": 1,
+      "nicknames": [
+        "すっち"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "count": 2,
+      "nicknames": [
+        "tomo",
+        "ごま和田萬 萬次郎蔵"
       ]
     }
   ],
@@ -624,6 +662,62 @@
       "created_at": "2026-12-10 20:31:47",
       "gender": "男性",
       "age_group": "30代"
+    },
+    {
+      "account_id": "67e41a88-6061-7081-2a4e-2a5abd96b064",
+      "nickname": "ゆかさん",
+      "created_at": "2026-12-11 20:31:51",
+      "gender": "女性",
+      "age_group": "60代"
+    },
+    {
+      "account_id": "57540a88-e011-7046-718f-02fa65673263",
+      "nickname": "TEN.",
+      "created_at": "2026-12-12 14:13:15",
+      "gender": "女性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "c774fa28-5031-7011-2a65-77d226d56bd0",
+      "nickname": "Mokayama",
+      "created_at": "2026-12-15 08:50:29",
+      "gender": "男性",
+      "age_group": "70代"
+    },
+    {
+      "account_id": "07149a68-6091-7059-d540-d1ff2f5fa311",
+      "nickname": "Ku---",
+      "created_at": "2026-12-15 09:33:23",
+      "gender": "女性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "9734aa58-d081-7018-89fd-36a99c1920a3",
+      "nickname": "たかやまん",
+      "created_at": "2026-12-15 12:32:57",
+      "gender": "男性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "87543a08-80a1-7099-9480-bd663934701d",
+      "nickname": "すっち",
+      "created_at": "2026-12-16 14:59:22",
+      "gender": "男性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
+      "nickname": "ごま和田萬 萬次郎蔵",
+      "created_at": "2026-12-17 14:01:01",
+      "gender": "無回答",
+      "age_group": "50代"
+    },
+    {
+      "account_id": "87443a68-a021-7052-6c5e-3e411e39063f",
+      "nickname": "tomo",
+      "created_at": "2026-12-17 14:34:34",
+      "gender": "無回答",
+      "age_group": "40代"
     }
   ],
   "drops": [
@@ -788,6 +882,26 @@
       "longitude": 135.50866666666667
     },
     {
+      "posted_at": "2026-11-10 14:44:30.173",
+      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
+      "nickname": "ごま和田萬 萬次郎蔵",
+      "sentence": "おにぎりランチ♪ 暖かい店内でほっこりランチ。 無性に食べたくなるおにぎり。 心までほっこりする美味しさです！",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/fbe16984-cc3d-46ee-aabc-8281f69912de.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/fbe16984-cc3d-46ee-aabc-8281f69912de_thumbnail.jpeg",
+      "latitude": 34.69307909292992,
+      "longitude": 135.51118731998838
+    },
+    {
+      "posted_at": "2026-11-13 10:54:20.041",
+      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
+      "nickname": "ごま和田萬 萬次郎蔵",
+      "sentence": "萬次郎蔵でお買い物 さっぱりとポン酢、お野菜入れて担々麺、 ごま鍋もいいな♪ どれを選んでも七味をパラッとひとふり！ 今日は何を食べようかな？",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/d57d9426-13a6-4f9b-89f9-ea9dbc19d9df.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/d57d9426-13a6-4f9b-89f9-ea9dbc19d9df_thumbnail.jpeg",
+      "latitude": 34.69306868055685,
+      "longitude": 135.51119450679062
+    },
+    {
       "posted_at": "2026-11-13 12:45:52.871",
       "account_id": "57848a18-c071-7052-75eb-3c458933b28d",
       "nickname": "くふ",
@@ -826,6 +940,66 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/dd89955d-3999-4998-bf5f-c9514e08ccd3_thumbnail.jpeg",
       "latitude": 34.69236128364632,
       "longitude": 135.51237698575687
+    },
+    {
+      "posted_at": "2026-12-11 20:39:47.660",
+      "account_id": "67e41a88-6061-7081-2a4e-2a5abd96b064",
+      "nickname": "ゆかさん",
+      "sentence": "ゴッホの夜の絵をみた。 こんなに空が綺麗かなと思っていたけど ここにもキラキラ輝く 夜空があった。 こんな夜景に出会えてよかった。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/fc9a6943-ab03-4153-8835-a5703b3f4ae8.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/fc9a6943-ab03-4153-8835-a5703b3f4ae8_thumbnail.jpeg",
+      "latitude": 34.69231388888888,
+      "longitude": 135.50672777777777
+    },
+    {
+      "posted_at": "2026-12-15 09:37:25.402",
+      "account_id": "07149a68-6091-7059-d540-d1ff2f5fa311",
+      "nickname": "Ku---",
+      "sentence": "ようやく始めたランニング 少し走っただけで体力の限界だった でも走り終わった後に見上げた空は いつもと違う空に見えた また来月頑張ろう",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/38d6206c-e171-4ceb-aee2-724c16a3923e.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/38d6206c-e171-4ceb-aee2-724c16a3923e_thumbnail.jpeg",
+      "latitude": 34.691227777777776,
+      "longitude": 135.51086388888888
+    },
+    {
+      "posted_at": "2026-12-15 20:13:19.276",
+      "account_id": "57540a88-e011-7046-718f-02fa65673263",
+      "nickname": "TEN.",
+      "sentence": "空を見上げるように佇むライオンの石像。 力強くて、どこか優しい表情。 青空と白い雲を背景にすると いつもより堂々として見える。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/2af3a9bf-b18d-48fe-8574-e6bc779568ad.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/2af3a9bf-b18d-48fe-8574-e6bc779568ad_thumbnail.jpeg",
+      "latitude": 34.69201243622218,
+      "longitude": 135.50677125514395
+    },
+    {
+      "posted_at": "2026-12-15 20:17:38.722",
+      "account_id": "57540a88-e011-7046-718f-02fa65673263",
+      "nickname": "TEN.",
+      "sentence": "バラ園では、街灯にもバラが咲いてる。 淡いブルーの柱に浮かぶ花や葉っぱ。 こんなところまで丁寧にデザインされている。 こういう細かなこだわりに心惹かれる。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/74f00c4e-7372-4a4e-a9a9-d9d408031457.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/74f00c4e-7372-4a4e-a9a9-d9d408031457_thumbnail.jpeg",
+      "latitude": 34.69248834166449,
+      "longitude": 135.50736243175206
+    },
+    {
+      "posted_at": "2026-12-15 21:38:52.380",
+      "account_id": "57540a88-e011-7046-718f-02fa65673263",
+      "nickname": "TEN.",
+      "sentence": "ステンドグラスの美しさに目を奪われる。 その手前にある幾何学模様の鉄格子も素敵。 それぞれ違った魅力があるのに 組み合わさることで、より一層美しく見える。 何気ない場所にもこだわりが感じられる。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/18ab8ad3-bddd-4832-9007-87cd21c202b9.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/18ab8ad3-bddd-4832-9007-87cd21c202b9_thumbnail.jpeg",
+      "latitude": 34.6915628550548,
+      "longitude": 135.50682206117335
+    },
+    {
+      "posted_at": "2026-12-17 14:28:31.742",
+      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
+      "nickname": "ごま和田萬 萬次郎蔵",
+      "sentence": "先日のビビンバランチ♪ お野菜たっぷりで、体の中から元気チャージ！！ 彩りもよくて、おいしくいただきましたー さて、次はイルアエルで何を食べようかな～ 楽しみ！",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b0092b08-be13-410d-a15d-3d3031d13f90.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b0092b08-be13-410d-a15d-3d3031d13f90_thumbnail.jpeg",
+      "latitude": 34.69303863630445,
+      "longitude": 135.51118004348515
     }
   ]
 }

@@ -23,16 +23,21 @@ def read_csv(path: Path, required_columns: set[str]) -> list[dict[str, str]]:
         return list(reader)
 
 
-def read_ignored_account_ids(path: Path) -> set[str]:
+def read_ignore_config(path: Path) -> tuple[set[str], set[str]]:
     with path.open(encoding="utf-8") as source:
         payload = json.load(source)
-    account_ids = payload.get("ignored_account_ids") if isinstance(payload, dict) else None
-    if not isinstance(account_ids, list) or any(
-        not isinstance(account_id, str) or not account_id.strip()
-        for account_id in account_ids
-    ):
-        raise ValueError(f"{path}: 'ignored_account_ids' must be an array of non-empty strings")
-    return {account_id.strip() for account_id in account_ids}
+    if not isinstance(payload, dict):
+        raise ValueError(f"{path}: expected a JSON object")
+
+    ignored_ids: dict[str, set[str]] = {}
+    for key in ("ignored_account_ids", "ignore_artwork_ids"):
+        values = payload.get(key)
+        if not isinstance(values, list) or any(
+            not isinstance(value, str) or not value.strip() for value in values
+        ):
+            raise ValueError(f"{path}: '{key}' must be an array of non-empty strings")
+        ignored_ids[key] = {value.strip() for value in values}
+    return ignored_ids["ignored_account_ids"], ignored_ids["ignore_artwork_ids"]
 
 
 def parse_row_date(value: str, path: Path, row_number: int) -> date:
@@ -63,9 +68,13 @@ def prepare_data(
     drops_csv: Path,
     generated_at: datetime | None = None,
     ignored_account_ids: set[str] | None = None,
+    ignored_artwork_ids: set[str] | None = None,
 ) -> dict[str, Any]:
     ignored_account_ids = {
         account_id.strip() for account_id in (ignored_account_ids or set())
+    }
+    ignored_artwork_ids = {
+        artwork_id.strip() for artwork_id in (ignored_artwork_ids or set())
     }
     users_rows = read_csv(
         users_csv,
@@ -138,8 +147,6 @@ def prepare_data(
     seen_artwork_ids: set[str] = set()
     for row_number, row in enumerate(drops_rows, start=2):
         account_id = row["account_id"].strip()
-        if account_id in operation_member_ids or account_id in ignored_account_ids:
-            continue
         if row["open_range"].strip() not in {"001", "1"}:
             continue
         if row["post_collab_event_name"] != EVENT_ID:
@@ -154,6 +161,8 @@ def prepare_data(
         artwork_id = row["artwork_id"].strip()
         if not artwork_id:
             raise ValueError(f"{drops_csv}: missing artwork_id at row {row_number}")
+        if artwork_id in ignored_artwork_ids:
+            continue
         if artwork_id in seen_artwork_ids:
             raise ValueError(f"{drops_csv}: duplicate artwork_id at row {row_number}: {artwork_id}")
         if not account_id:
@@ -220,11 +229,12 @@ def main() -> None:
     parser.add_argument("--output", required=True, type=Path)
     arguments = parser.parse_args()
 
-    ignored_account_ids = read_ignored_account_ids(IGNORE_FILE)
+    ignored_account_ids, ignored_artwork_ids = read_ignore_config(IGNORE_FILE)
     payload = prepare_data(
         arguments.users_csv,
         arguments.drops_csv,
         ignored_account_ids=ignored_account_ids,
+        ignored_artwork_ids=ignored_artwork_ids,
     )
     arguments.output.parent.mkdir(parents=True, exist_ok=True)
     arguments.output.write_text(

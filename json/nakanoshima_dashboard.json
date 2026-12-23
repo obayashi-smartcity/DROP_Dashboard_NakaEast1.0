@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-23T01:26:20.601748+00:00",
+    "generated_at": "2026-12-23T02:57:32.640837+00:00",
     "latest_timestamp": "2026-12-21 15:06:10.885",
     "period": {
       "start": "2026-10-17",
@@ -10,7 +10,7 @@
   },
   "summary": {
     "registration_count": 75,
-    "drop_count": 56
+    "drop_count": 66
   },
   "registrations": [
     {
@@ -872,6 +872,16 @@
       "longitude": 135.50875675314052
     },
     {
+      "posted_at": "2026-10-24 17:25:18.319",
+      "account_id": "9754ca68-a0f1-70ee-c808-f0bba43ae91c",
+      "nickname": "Tanker",
+      "sentence": "音と光の動きがリンクしてると それだけで気持ちよくなる 音と光だけ、それだけなのに 贅沢な演出を体感できる すてきな展覧会！アートエリアB1",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/4a482556-f878-46eb-8d2a-fedcb50b671c.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/4a482556-f878-46eb-8d2a-fedcb50b671c_thumbnail.jpeg",
+      "latitude": 34.69307222222222,
+      "longitude": 135.50512777777777
+    },
+    {
       "posted_at": "2026-10-26 09:17:34.723",
       "account_id": "f7246aa8-8051-7037-5456-4677644ac7c0",
       "nickname": "にゃおり",
@@ -992,6 +1002,56 @@
       "longitude": 135.50866666666667
     },
     {
+      "posted_at": "2026-11-04 13:03:06.477",
+      "account_id": "5774ca28-00e1-7052-3652-d1823714c2af",
+      "nickname": "マスクが上手に着けられない",
+      "sentence": "何もなさそうな芝の枯れた土で 餌をついばむハト達。 こっちはこれから出勤なのに そんなことお構いなしに井戸端会議のよう。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/563a239f-a2a6-4fad-847f-0f9aba04aba7.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/563a239f-a2a6-4fad-847f-0f9aba04aba7_thumbnail.jpeg",
+      "latitude": 34.69179174013646,
+      "longitude": 135.51054991584468
+    },
+    {
+      "posted_at": "2026-11-04 13:09:01.831",
+      "account_id": "5774ca28-00e1-7052-3652-d1823714c2af",
+      "nickname": "マスクが上手に着けられない",
+      "sentence": "中之島公園は、セントラルパークに比べれば 随分と小さいけれど、 それでもここは大阪のセントラルパークだ！ ビルに負けずに広がる青空と芝生が眺められる この高台からの景色が好き。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/a52fe833-f2b8-4ce2-9602-a49dedd0c4ac.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/a52fe833-f2b8-4ce2-9602-a49dedd0c4ac_thumbnail.jpeg",
+      "latitude": 34.69143392250497,
+      "longitude": 135.51167526583072
+    },
+    {
+      "posted_at": "2026-11-05 15:45:16.266",
+      "account_id": "77144a98-c0d1-7032-1c90-8ca8c6d7ccec",
+      "nickname": "限界OL",
+      "sentence": "中之島公園から見る 緑の向こうにビルが並ぶ景色 もともと好きやけど 空まできれいに染まってたら そりゃ立ち止まっちゃう",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/accff1c9-459c-4610-9744-78b00ac08118.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/accff1c9-459c-4610-9744-78b00ac08118_thumbnail.jpeg",
+      "latitude": 34.692455849135214,
+      "longitude": 135.5078957304694
+    },
+    {
+      "posted_at": "2026-11-05 15:56:59.880",
+      "account_id": "77144a98-c0d1-7032-1c90-8ca8c6d7ccec",
+      "nickname": "限界OL",
+      "sentence": "川から見る中之島 いつもより少し特別で 川の上も心地よくて ずっとこのまま 眺めていたくなる",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/0d15b088-7be7-48da-9f71-19187e7ee19c.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/0d15b088-7be7-48da-9f71-19187e7ee19c_thumbnail.jpeg",
+      "latitude": 34.692711521612175,
+      "longitude": 135.50739635731
+    },
+    {
+      "posted_at": "2026-11-05 16:06:39.990",
+      "account_id": "77144a98-c0d1-7032-1c90-8ca8c6d7ccec",
+      "nickname": "限界OL",
+      "sentence": "中之島公園のバラ 何回見てもきれいやなぁ 仕事帰りにも寄れる距離に こんな景色があるの なんかめっちゃ贅沢",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/afd7a028-3d62-4f97-ac40-836620fc31bb.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/afd7a028-3d62-4f97-ac40-836620fc31bb_thumbnail.jpeg",
+      "latitude": 34.69253791299576,
+      "longitude": 135.50786650222477
+    },
+    {
       "posted_at": "2026-11-06 16:06:54.332",
       "account_id": "67341af8-5081-7075-05ec-be011e0a984b",
       "nickname": "りんれん",
@@ -1072,6 +1132,16 @@
       "longitude": 135.49681916723046
     },
     {
+      "posted_at": "2026-12-07 15:45:31.508",
+      "account_id": "17a46ae8-40f1-70ca-225e-a1cb1d69d443",
+      "nickname": "むむむ",
+      "sentence": "初めて来た はちけんやリバーステージ 中之島の雑踏を感じさせない 時間が止まったような場所 穴場スポットだ、また来よう",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/8ddf9d96-758c-4a7a-ac4f-26af45a43456.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/8ddf9d96-758c-4a7a-ac4f-26af45a43456_thumbnail.jpeg",
+      "latitude": 34.6906280650403,
+      "longitude": 135.51380324243405
+    },
+    {
       "posted_at": "2026-12-10 16:26:34.757",
       "account_id": "e7c46ad8-5021-7046-9149-27fda8d91356",
       "nickname": "ミナヅキ",
@@ -1122,6 +1192,16 @@
       "longitude": 135.50542373210192
     },
     {
+      "posted_at": "2026-12-13 15:46:20.319",
+      "account_id": "17a46ae8-40f1-70ca-225e-a1cb1d69d443",
+      "nickname": "むむむ",
+      "sentence": "中之島公園 すっかりクリスマスムード オフィスビルと光の融合 皆が働いているから見れる光で... 申し訳なさを感じながらも光の虜になっていた",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/8b4b5a8f-c481-42d4-a456-1e4a3c92a1a3.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/8b4b5a8f-c481-42d4-a456-1e4a3c92a1a3_thumbnail.jpeg",
+      "latitude": 34.693913,
+      "longitude": 135.502298
+    },
+    {
       "posted_at": "2026-12-15 09:37:25.402",
       "account_id": "07149a68-6091-7059-d540-d1ff2f5fa311",
       "nickname": "Ku---",
@@ -1170,6 +1250,16 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/18ab8ad3-bddd-4832-9007-87cd21c202b9_thumbnail.jpeg",
       "latitude": 34.6915628550548,
       "longitude": 135.50682206117335
+    },
+    {
+      "posted_at": "2026-12-17 14:28:31.742",
+      "account_id": "9774ba38-10d1-70e6-9339-f2924b880765",
+      "nickname": "ごま和田萬 萬次郎蔵",
+      "sentence": "先日のビビンバランチ♪ お野菜たっぷりで、体の中から元気チャージ！！ 彩りもよくて、おいしくいただきましたー さて、次はイルアエルで何を食べようかな～ 楽しみ！",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b0092b08-be13-410d-a15d-3d3031d13f90.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b0092b08-be13-410d-a15d-3d3031d13f90_thumbnail.jpeg",
+      "latitude": 34.69303863630445,
+      "longitude": 135.51118004348515
     },
     {
       "posted_at": "2026-12-18 13:45:12.021",
@@ -1330,6 +1420,16 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/3d18a0cf-065f-4197-bde8-2f01c09deda5_thumbnail.jpeg",
       "latitude": 34.69433642119478,
       "longitude": 135.50091040386965
+    },
+    {
+      "posted_at": "2026-12-19 11:18:47.232",
+      "account_id": "cc3c7422-4dbe-47ce-b86a-b362cf216395",
+      "nickname": "O.S",
+      "sentence": "いつもとは違う角度、高さからみるいつもの街 日常では気づけないことに 気づかせてくれる 今日はいつもとは違う道から 駅まで歩いてみようかな",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/f182fe7e-3ec5-403d-ba1c-626a93475c2c.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/f182fe7e-3ec5-403d-ba1c-626a93475c2c_thumbnail.jpeg",
+      "latitude": 34.69566217504763,
+      "longitude": 135.50089560501507
     },
     {
       "posted_at": "2026-12-21 10:41:39.363",

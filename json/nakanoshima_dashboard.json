@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-23T00:45:30.768295+00:00",
+    "generated_at": "2026-12-23T01:26:20.601748+00:00",
     "latest_timestamp": "2026-12-21 15:06:10.885",
     "period": {
       "start": "2026-10-17",
@@ -10,7 +10,7 @@
   },
   "summary": {
     "registration_count": 75,
-    "drop_count": 34
+    "drop_count": 56
   },
   "registrations": [
     {
@@ -872,6 +872,26 @@
       "longitude": 135.50875675314052
     },
     {
+      "posted_at": "2026-10-26 09:17:34.723",
+      "account_id": "f7246aa8-8051-7037-5456-4677644ac7c0",
+      "nickname": "にゃおり",
+      "sentence": "ムクムクと 気球が起き上がる 貴重な瞬間を見ちゃった からに 輝き",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b212709a-a4d0-4267-95d2-533bca2dfa26.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b212709a-a4d0-4267-95d2-533bca2dfa26_thumbnail.jpeg",
+      "latitude": 34.693913,
+      "longitude": 135.502298
+    },
+    {
+      "posted_at": "2026-10-28 12:58:09.553",
+      "account_id": "c7d4fa28-10f1-70bf-8b6e-d4e979be3eef",
+      "nickname": "himeji",
+      "sentence": "10/28から10/30まで 錦橋が「加島屋橋」に 歴史展示やマルシェ、ビアガーデンも。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/85f1da6d-5bcf-4cea-82ac-8231893c258d.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/85f1da6d-5bcf-4cea-82ac-8231893c258d_thumbnail.jpeg",
+      "latitude": 34.693001462491644,
+      "longitude": 135.49684590892252
+    },
+    {
       "posted_at": "2026-10-28 12:59:43.028",
       "account_id": "97d4dab8-7081-70f5-a187-8d8325a94df8",
       "nickname": "べ",
@@ -890,6 +910,26 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/d1849470-e452-447f-8ccb-916e439d1274_thumbnail.jpeg",
       "latitude": 34.6928108903903,
       "longitude": 135.49685416165906
+    },
+    {
+      "posted_at": "2026-10-28 18:48:11.050",
+      "account_id": "c7d4fa28-10f1-70bf-8b6e-d4e979be3eef",
+      "nickname": "himeji",
+      "sentence": "錦橋イベント開催中！（30日まで） 夜はゴスペルコンサート レッドカーペットも素敵",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/abb08597-4ff0-46c9-833f-26844053e05c.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/abb08597-4ff0-46c9-833f-26844053e05c_thumbnail.jpeg",
+      "latitude": 34.69309486445466,
+      "longitude": 135.49684226413925
+    },
+    {
+      "posted_at": "2026-10-28 20:10:43.673",
+      "account_id": "17345a48-c001-7004-3f50-208d1573a8f4",
+      "nickname": "miya",
+      "sentence": "中之島美術館で 「コレナカNMAOサテライト」という 小さな展示を見つけました。 ちょっと隠れ家みたいでよかった。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/246081f9-f123-47a9-8066-054d23e429a0.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/246081f9-f123-47a9-8066-054d23e429a0_thumbnail.jpeg",
+      "latitude": 34.69353004000702,
+      "longitude": 135.49144506454468
     },
     {
       "posted_at": "2026-10-31 17:27:47.747",
@@ -952,6 +992,46 @@
       "longitude": 135.50866666666667
     },
     {
+      "posted_at": "2026-11-06 16:06:54.332",
+      "account_id": "67341af8-5081-7075-05ec-be011e0a984b",
+      "nickname": "りんれん",
+      "sentence": "ここのとんかつ とろけます とんかつの概念 変わります 是非、家族や自分へのご褒美に",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b797472f-d8ca-4e17-81be-62ada0874237.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b797472f-d8ca-4e17-81be-62ada0874237_thumbnail.jpeg",
+      "latitude": 34.68963347485542,
+      "longitude": 135.5057492852211
+    },
+    {
+      "posted_at": "2026-11-07 00:46:20.785",
+      "account_id": "67d41a08-7061-703a-5b95-9ef938f3eea4",
+      "nickname": "mori",
+      "sentence": "天満橋からの夕焼け 東西方向の河川ならではの風景 ビル群のシルエットが美しい",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/70c38264-96f8-4df7-993f-eef0a681228d.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/70c38264-96f8-4df7-993f-eef0a681228d_thumbnail.jpeg",
+      "latitude": 34.69131495340509,
+      "longitude": 135.51737617731976
+    },
+    {
+      "posted_at": "2026-11-11 22:31:17.144",
+      "account_id": "67d41a08-7061-703a-5b95-9ef938f3eea4",
+      "nickname": "mori",
+      "sentence": "なんだか神聖な東屋だなと思ったら 西八角殿跡という 難波宮の遺構でした ただ保存されるだけでなく 子どもたちの遊び場にもなる歴史遺産",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b13b4d89-e921-44fc-b4a6-df02b8d03d8f.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b13b4d89-e921-44fc-b4a6-df02b8d03d8f_thumbnail.jpeg",
+      "latitude": 34.680943847766,
+      "longitude": 135.52245439895992
+    },
+    {
+      "posted_at": "2026-11-12 13:13:02.459",
+      "account_id": "066ab546-6d3f-41e5-8253-fa832fa65af3",
+      "nickname": "kiki",
+      "sentence": "永遠に続くような夜 バラの花に導かれて やってきた中之島公園 その幻想的な世界は 都会のなかの楽園でした",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/bac29473-6e07-468d-9209-b60f15c083ff.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/bac29473-6e07-468d-9209-b60f15c083ff_thumbnail.jpeg",
+      "latitude": 34.692689464240736,
+      "longitude": 135.5078706650808
+    },
+    {
       "posted_at": "2026-11-13 12:45:52.871",
       "account_id": "57848a18-c071-7052-75eb-3c458933b28d",
       "nickname": "くふ",
@@ -982,6 +1062,16 @@
       "longitude": 135.507851431162
     },
     {
+      "posted_at": "2026-11-19 14:28:56.383",
+      "account_id": "47b49a98-8031-70dc-04ae-80b322ef10dd",
+      "nickname": "むらわん",
+      "sentence": "こんな低い窓、誰がのぞくんだろう 人目を気にしてしゃがんでみる 窓の向こうに家路につくひとたち 少しだけ、特別な発見 さて、誰に伝えよう",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/e1c17c0e-b3ac-4012-8d09-fe23745d4cf9.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/e1c17c0e-b3ac-4012-8d09-fe23745d4cf9_thumbnail.jpeg",
+      "latitude": 34.69286041944604,
+      "longitude": 135.49681916723046
+    },
+    {
       "posted_at": "2026-12-10 16:26:34.757",
       "account_id": "e7c46ad8-5021-7046-9149-27fda8d91356",
       "nickname": "ミナヅキ",
@@ -1002,6 +1092,36 @@
       "longitude": 135.50672777777777
     },
     {
+      "posted_at": "2026-12-12 13:20:17.067",
+      "account_id": "67d41a08-7061-703a-5b95-9ef938f3eea4",
+      "nickname": "mori",
+      "sentence": "大阪市役所イルミネーション 毎年何気なく目にしてるけど なんだかんだ記憶に残る景色 帰り道も歩いて帰りたくなる",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/8b93a7b6-fdba-4706-8ca5-8520eff1558b.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/8b93a7b6-fdba-4706-8ca5-8520eff1558b_thumbnail.jpeg",
+      "latitude": 34.693843091254905,
+      "longitude": 135.50130586658395
+    },
+    {
+      "posted_at": "2026-12-12 13:23:18.931",
+      "account_id": "67d41a08-7061-703a-5b95-9ef938f3eea4",
+      "nickname": "mori",
+      "sentence": "並木道のイルミネーション いつもの通り道が全く違って見える みんなゆっくり歩いてて楽しげ",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/ccdeb1db-9535-48ea-8918-77248a6f66d3.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/ccdeb1db-9535-48ea-8918-77248a6f66d3_thumbnail.jpeg",
+      "latitude": 34.69332662281383,
+      "longitude": 135.5021600950329
+    },
+    {
+      "posted_at": "2026-12-12 16:36:16.828",
+      "account_id": "17c4da38-0041-70e5-3260-82d36e17fee6",
+      "nickname": "たつ",
+      "sentence": "11月17日 建築セミナー会場から見た中之島 ポケットに入れて持って帰りたいくらいだった",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/f8c8ba96-106c-4000-b59c-fe91b7a4f7e8.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/f8c8ba96-106c-4000-b59c-fe91b7a4f7e8_thumbnail.jpeg",
+      "latitude": 34.692102876519314,
+      "longitude": 135.50542373210192
+    },
+    {
       "posted_at": "2026-12-15 09:37:25.402",
       "account_id": "07149a68-6091-7059-d540-d1ff2f5fa311",
       "nickname": "Ku---",
@@ -1010,6 +1130,16 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/38d6206c-e171-4ceb-aee2-724c16a3923e_thumbnail.jpeg",
       "latitude": 34.691227777777776,
       "longitude": 135.51086388888888
+    },
+    {
+      "posted_at": "2026-12-15 13:35:19.454",
+      "account_id": "67d41a08-7061-703a-5b95-9ef938f3eea4",
+      "nickname": "mori",
+      "sentence": "中之島公園にクリスマスツリー登場 リユースできる仮設物って 環境にやさしくてサステナブル",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/11125c0d-0ac0-400f-861c-4cf5b79fb9bd.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/11125c0d-0ac0-400f-861c-4cf5b79fb9bd_thumbnail.jpeg",
+      "latitude": 34.69166041812295,
+      "longitude": 135.510248649189
     },
     {
       "posted_at": "2026-12-15 20:13:19.276",
@@ -1072,6 +1202,26 @@
       "longitude": 135.50664316080633
     },
     {
+      "posted_at": "2026-12-18 18:42:36.714",
+      "account_id": "47b49a98-8031-70dc-04ae-80b322ef10dd",
+      "nickname": "むらわん",
+      "sentence": "御堂筋 金の並木に 灯ともして 師走の街を 車ながれゆく",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/66f74fd8-013c-4f1d-b6a5-41886e3092ed.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/66f74fd8-013c-4f1d-b6a5-41886e3092ed_thumbnail.jpeg",
+      "latitude": 34.69250112331934,
+      "longitude": 135.50106412165704
+    },
+    {
+      "posted_at": "2026-12-18 19:11:50.132",
+      "account_id": "f7243a08-2011-70e4-abe5-c4ea854117ad",
+      "nickname": "ニックネーム未設定",
+      "sentence": "御堂筋で新たな出会い イルミネーションで共創 御堂筋・中之島 地域活性ハブ@WowUs",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/caa87cdf-6c7f-463d-89ca-67c3e9a447e7.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/caa87cdf-6c7f-463d-89ca-67c3e9a447e7_thumbnail.jpeg",
+      "latitude": 34.69562483493324,
+      "longitude": 135.50065677928612
+    },
+    {
       "posted_at": "2026-12-18 19:11:58.989",
       "account_id": "37e45ac8-7081-7032-9ac5-e4eb77b4b02c",
       "nickname": "JIMBO",
@@ -1112,6 +1262,26 @@
       "longitude": 135.50077777777778
     },
     {
+      "posted_at": "2026-12-18 19:20:20.224",
+      "account_id": "87d43ad8-e081-705c-0b0e-02cac3d81042",
+      "nickname": "ニックネーム未設定",
+      "sentence": "大動脈！ 宝石箱やー 高いところからも下で見てもいい 寒いのがいい",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/742083da-08a4-4c7a-a2df-7359b580a68b.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/742083da-08a4-4c7a-a2df-7359b580a68b_thumbnail.jpeg",
+      "latitude": 34.695072222222215,
+      "longitude": 135.5009777777778
+    },
+    {
+      "posted_at": "2026-12-18 19:29:41.306",
+      "account_id": "e7d4da28-1041-70d3-b385-ec1351388d18",
+      "nickname": "ニックネーム未設定",
+      "sentence": "夜中の御堂筋の歩道を撮影しました。 今年は、一ヶ所のゾーンに、様々な色の 電球が点灯されており、魅了されました。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/abcf9ef0-e38a-451a-a332-86c12ad3dd1f.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/abcf9ef0-e38a-451a-a332-86c12ad3dd1f_thumbnail.jpeg",
+      "latitude": 34.67019288674694,
+      "longitude": 135.5002908342149
+    },
+    {
       "posted_at": "2026-12-18 19:49:17.323",
       "account_id": "a774aa08-6071-70b1-6819-9c026ac0c971",
       "nickname": "sakutoshi",
@@ -1120,6 +1290,56 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/dcf062ab-2752-44ad-8bb8-a98e89179eca_thumbnail.jpeg",
       "latitude": 34.69566581284806,
       "longitude": 135.5004998254261
+    },
+    {
+      "posted_at": "2026-12-18 19:50:23.455",
+      "account_id": "b7144af8-20f1-700e-fea5-c6bcf9bf8f35",
+      "nickname": "ニックネーム未設定",
+      "sentence": "ビルの谷間で主張するイチョウたち 新しいビルたちと89歳の御堂筋 年末、遅くまでお疲れさまです",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/e9ac07b1-6f39-4ce5-8ad7-1ae6ee453b96.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/e9ac07b1-6f39-4ce5-8ad7-1ae6ee453b96_thumbnail.jpeg",
+      "latitude": 34.69538737716868,
+      "longitude": 135.50066820974624
+    },
+    {
+      "posted_at": "2026-12-18 19:55:47.288",
+      "account_id": "45f9a623-da58-4d0f-930c-b9cea58240a4",
+      "nickname": "Paul",
+      "sentence": "光の道、上から見ると 街の形がはっきりと見えてくる 目を凝らすと 車の動きや人の動きが見えてくる 街が生きているようだ",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/a3315c89-0999-49b0-8c12-ed769837027a.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/a3315c89-0999-49b0-8c12-ed769837027a_thumbnail.jpeg",
+      "latitude": 34.695861651879135,
+      "longitude": 135.50056945326065
+    },
+    {
+      "posted_at": "2026-12-19 09:03:42.229",
+      "account_id": "67d41a08-7061-703a-5b95-9ef938f3eea4",
+      "nickname": "mori",
+      "sentence": "いつもの御堂筋も、視点を変えると新鮮 イルミネーションは ビルから眺めるのも歩道から見るのもいいけど 車から眺めるのも格別かも",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/64414634-9f70-4ad1-a5c1-16b0ba1c26ea.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/64414634-9f70-4ad1-a5c1-16b0ba1c26ea_thumbnail.jpeg",
+      "latitude": 34.693448813245595,
+      "longitude": 135.50103073160133
+    },
+    {
+      "posted_at": "2026-12-19 09:57:09.148",
+      "account_id": "b7243af8-d061-70a2-6023-cbd22746a1d8",
+      "nickname": "ke-kun",
+      "sentence": "一仕事終えた夜 肩の荷がおりた同僚たちの背中 金曜の夜に溶け込んで なんだか居心地がいい ええ街やなー",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/3d18a0cf-065f-4197-bde8-2f01c09deda5.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/3d18a0cf-065f-4197-bde8-2f01c09deda5_thumbnail.jpeg",
+      "latitude": 34.69433642119478,
+      "longitude": 135.50091040386965
+    },
+    {
+      "posted_at": "2026-12-21 10:41:39.363",
+      "account_id": "c04aabf6-9500-416a-8edd-b9308ec688e7",
+      "nickname": "まちニッキ",
+      "sentence": "中之島公園で 揺れる川面のゆらゆらを ただただ眺めて 時間が過ぎれば いいのになあ",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/f0e70836-ac0a-4b35-9057-429143ecd92a.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/f0e70836-ac0a-4b35-9057-429143ecd92a_thumbnail.jpeg",
+      "latitude": 34.69298573646866,
+      "longitude": 135.50411630996624
     },
     {
       "posted_at": "2026-12-21 15:06:10.885",

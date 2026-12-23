@@ -13,7 +13,7 @@
 
 入力元は `.memo/datasource/mart_user.csv` と `.memo/datasource/mart_drop.csv` です。`.memo/` はローカルの入力データや作業メモを置く場所で、Git管理・公開の対象ではありません。
 
-`python/prepare_nakanoshima_data.py` は中之島EASTよりみちPROJECT 2026の対象データを抽出し、アカウントIDで登録と投稿を紐づけ、`json/nakanoshima_dashboard.json` を生成します。`mart_user.csv` の `is_operation_member` が `true` のアカウントと、`json/nakanoshima_dashboard_ignore.json` の `ignored_account_ids` に記載したアカウントは、登録情報・登録集計・投稿のすべてから除外します。また、`mart_drop.csv` は `open_range` が公開値の `001` または `1` の投稿のみを含めます。JSONには公開対象の登録属性、投稿本文、画像URL、対象投稿の座標が含まれます。画像ファイル自体はコピーしません。
+`python/prepare_nakanoshima_data.py` は中之島EASTよりみちPROJECT 2026の対象データを抽出し、`json/nakanoshima_dashboard.json` を生成します。登録情報・登録集計は `mart_user.csv` の `inflow_event_id` が中之島を示すアカウントに限定します。投稿は登録経路にかかわらず、中之島向けの投稿を対象とし、公開範囲が `001` または `1` のものを含めます。`mart_user.csv` の `is_operation_member` が `true` のアカウントと、`json/nakanoshima_dashboard_ignore.json` の `ignored_account_ids` に記載したアカウントは、登録情報・登録集計・投稿のすべてから除外します。JSONには公開対象の登録属性、投稿本文、画像URL、対象投稿の座標が含まれます。画像ファイル自体はコピーしません。
 
 入力CSVは `.memo/` に置き、Gitには追加しません。除外リスト `json/nakanoshima_dashboard_ignore.json` と、生成した `json/nakanoshima_dashboard.json` はGit追跡します。公開前にJSONの差分と、登録属性・投稿本文・座標・画像URLが公開可能な内容であることを確認してください。
 

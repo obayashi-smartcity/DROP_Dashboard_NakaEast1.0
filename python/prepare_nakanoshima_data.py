@@ -88,6 +88,7 @@ def prepare_data(
             "post_dated_at",
             "sentence",
             "account_id",
+            "account_name",
             "open_range",
             "latitude",
             "longitude",
@@ -115,9 +116,6 @@ def prepare_data(
         existing = users_by_id.get(account_id)
         if existing is None or row["created_at"] < existing["created_at"]:
             users_by_id[account_id] = row
-
-    if not users_by_id:
-        raise ValueError("No Nakanoshima registrations found on or after 2026-10-17")
 
     registrations_by_date: dict[str, list[str]] = defaultdict(list)
     users: list[dict[str, str]] = []
@@ -163,20 +161,19 @@ def prepare_data(
         seen_artwork_ids.add(artwork_id)
         eligible_drops.append(row)
 
-    if not eligible_drops:
-        raise ValueError("No Nakanoshima posts found on or after 2026-10-17")
+    if not users_by_id and not eligible_drops:
+        raise ValueError("No Nakanoshima registrations or posts found on or after 2026-10-17")
 
     drops = []
     for row in eligible_drops:
         account_id = row["account_id"].strip()
-        if account_id not in users_by_id:
-            continue
+        user = users_by_id.get(account_id)
         latitude, longitude = valid_coordinates(row)
         drops.append(
             {
                 "posted_at": row["post_dated_at"],
                 "account_id": account_id,
-                "nickname": users_by_id[account_id]["account_name"],
+                "nickname": user["account_name"] if user else row["account_name"],
                 "sentence": row["sentence"],
                 "image_file_path": row.get("image_file_path", "") or "",
                 "image_file_path_thumbnail": row.get("image_file_path_thumbnail", "") or "",
@@ -235,7 +232,7 @@ def main() -> None:
     )
     print(
         f"Wrote {arguments.output}: {payload['summary']['registration_count']} registrations, "
-        f"{payload['summary']['drop_count']} linked posts"
+        f"{payload['summary']['drop_count']} posts"
     )
 
 

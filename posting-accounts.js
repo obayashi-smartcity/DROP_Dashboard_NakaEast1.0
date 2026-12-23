@@ -17,13 +17,21 @@ const postingAccountDateFormat = new Intl.DateTimeFormat("ja-JP", {
 });
 
 function renderPostingAccounts(users, drops) {
-  const postCounts = new Map();
+  const usersById = new Map(users.map((user) => [user.account_id, user]));
+  const postingUsersById = new Map();
   drops.forEach((drop) => {
-    postCounts.set(drop.account_id, (postCounts.get(drop.account_id) || 0) + 1);
+    const user = usersById.get(drop.account_id);
+    const postingUser = postingUsersById.get(drop.account_id) || {
+      account_id: drop.account_id,
+      nickname: user?.nickname || drop.nickname,
+      age_group: user?.age_group || "",
+      gender: user?.gender || "",
+      postCount: 0,
+    };
+    postingUser.postCount += 1;
+    postingUsersById.set(drop.account_id, postingUser);
   });
-  const postingUsers = users
-    .filter((user) => postCounts.has(user.account_id))
-    .map((user) => ({ ...user, postCount: postCounts.get(user.account_id) }))
+  const postingUsers = [...postingUsersById.values()]
     .sort((left, right) => right.postCount - left.postCount || (left.nickname || "").localeCompare(right.nickname || "", "ja"));
 
   postingAccountElements.userCount.textContent = postingAccountNumberFormat.format(postingUsers.length);

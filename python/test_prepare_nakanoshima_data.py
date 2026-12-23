@@ -25,6 +25,7 @@ DROP_COLUMNS = [
     "post_dated_at",
     "sentence",
     "account_id",
+    "account_name",
     "open_range",
     "image_file_path",
     "image_file_path_thumbnail",
@@ -115,6 +116,7 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "post_dated_at": "2026-10-17 09:00:00",
                     "sentence": "<script>alert(1)</script>",
                     "account_id": "duplicate",
+                    "account_name": "Post Nickname",
                     "open_range": "001",
                     "image_file_path": "https://private.invalid/image.jpg",
                     "image_file_path_thumbnail": "https://private.invalid/image_thumbnail.jpg",
@@ -122,12 +124,13 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
                     "longitude": "135.5",
                 },
                 {
-                    "artwork_id": "not-registered",
+                    "artwork_id": "post-without-registration",
                     "tenant": "nakanoshima",
                     "post_collab_event_name": "nakanoshima",
                     "post_dated_at": "2026-10-18 09:00:00",
-                    "sentence": "Do not include",
+                    "sentence": "Include post without registration",
                     "account_id": "unknown",
+                    "account_name": "Unknown Author",
                     "open_range": "001",
                     "image_file_path": "",
                     "image_file_path_thumbnail": "",
@@ -194,10 +197,10 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
             generated_at=datetime(2026, 11, 2, tzinfo=timezone.utc),
         )
 
-    def test_boundary_deduplication_deleted_users_and_join_filter(self) -> None:
+    def test_boundary_deduplication_and_post_filters(self) -> None:
         payload = self.build_data()
 
-        self.assertEqual(payload["summary"], {"registration_count": 1, "drop_count": 1})
+        self.assertEqual(payload["summary"], {"registration_count": 1, "drop_count": 2})
         self.assertEqual(payload["users"][0]["account_id"], "duplicate")
         self.assertEqual(payload["users"][0]["nickname"], "First Nick")
         self.assertEqual(payload["users"][0]["gender"], "女性")
@@ -209,9 +212,13 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
         self.assertEqual(payload["drops"][0]["longitude"], 135.5)
         self.assertEqual(payload["drops"][0]["image_file_path"], "https://private.invalid/image.jpg")
         self.assertEqual(payload["drops"][0]["image_file_path_thumbnail"], "https://private.invalid/image_thumbnail.jpg")
-        self.assertEqual(payload["meta"]["latest_timestamp"], "2026-10-17 09:00:00")
-        self.assertEqual(payload["meta"]["period"]["end"], "2026-10-17")
-        self.assertNotIn("not-registered", json.dumps(payload))
+        self.assertEqual(payload["meta"]["latest_timestamp"], "2026-10-18 09:00:00")
+        self.assertEqual(payload["meta"]["period"]["end"], "2026-10-18")
+        self.assertEqual(
+            [drop["account_id"] for drop in payload["drops"]], ["duplicate", "unknown"]
+        )
+        self.assertEqual(payload["drops"][1]["nickname"], "Unknown Author")
+        self.assertIn("Include post without registration", json.dumps(payload))
         self.assertNotIn("operation-member", json.dumps(payload))
         self.assertNotIn("Do not include operation-member post", json.dumps(payload))
         self.assertNotIn("private-post", json.dumps(payload))
@@ -226,8 +233,58 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
 
         payload = prepare_data(self.users_csv, self.drops_csv)
 
-        self.assertEqual(payload["summary"]["drop_count"], 1)
+        self.assertEqual(payload["summary"]["drop_count"], 2)
         self.assertEqual(payload["drops"][0]["account_id"], "duplicate")
+
+    def test_post_is_included_when_author_registered_through_another_event(self) -> None:
+        self.build_data()
+        with self.drops_csv.open(encoding="utf-8", newline="") as source:
+            rows = list(csv.DictReader(source))
+        rows.append(
+            {
+                "artwork_id": "other-event-author-post",
+                "tenant": "nakanoshima",
+                "post_collab_event_name": "nakanoshima",
+                "post_dated_at": "2026-11-05 09:00:00",
+                "sentence": "Nakanoshima post by a different-event registrant",
+                "account_id": "other-event",
+                "account_name": "Other Event Author",
+                "open_range": "001",
+                "image_file_path": "",
+                "image_file_path_thumbnail": "",
+                "latitude": "34.7",
+                "longitude": "135.5",
+            }
+        )
+        self.write_csv(self.drops_csv, DROP_COLUMNS, rows)
+
+        payload = prepare_data(self.users_csv, self.drops_csv)
+
+        self.assertEqual(payload["summary"], {"registration_count": 1, "drop_count": 3})
+        self.assertEqual(payload["users"][0]["account_id"], "duplicate")
+        included_post = next(
+            drop for drop in payload["drops"] if drop["account_id"] == "other-event"
+        )
+        self.assertEqual(included_post["nickname"], "Other Event Author")
+        self.assertEqual(
+            included_post["sentence"], "Nakanoshima post by a different-event registrant"
+        )
+
+    def test_posts_are_generated_without_nakanoshima_registrations(self) -> None:
+        self.build_data()
+        with self.users_csv.open(encoding="utf-8", newline="") as source:
+            users = list(csv.DictReader(source))
+        for user in users:
+            if user["account_id"] == "duplicate":
+                user["inflow_event_id"] = "another-event"
+        self.write_csv(self.users_csv, USER_COLUMNS, users)
+
+        payload = prepare_data(self.users_csv, self.drops_csv)
+
+        self.assertEqual(payload["summary"], {"registration_count": 0, "drop_count": 2})
+        self.assertEqual(payload["users"], [])
+        post = next(drop for drop in payload["drops"] if drop["account_id"] == "duplicate")
+        self.assertEqual(post["nickname"], "Post Nickname")
 
     def test_ignored_account_is_removed_from_all_dashboard_data(self) -> None:
         self.build_data()
@@ -272,9 +329,11 @@ class PrepareNakanoshimaDataTests(unittest.TestCase):
             ignored_account_ids={" duplicate "},
         )
 
-        self.assertEqual(payload["summary"], {"registration_count": 1, "drop_count": 1})
+        self.assertEqual(payload["summary"], {"registration_count": 1, "drop_count": 2})
         self.assertEqual([user["account_id"] for user in payload["users"]], ["visible"])
-        self.assertEqual([drop["account_id"] for drop in payload["drops"]], ["visible"])
+        self.assertEqual(
+            [drop["account_id"] for drop in payload["drops"]], ["unknown", "visible"]
+        )
         self.assertEqual(payload["registrations"][0]["nicknames"], ["Visible User"])
         self.assertNotIn("duplicate", json.dumps(payload))
         self.assertNotIn("First Nick", json.dumps(payload))

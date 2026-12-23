@@ -26,7 +26,7 @@
 3. `json/nakanoshima_dashboard.json` の差分を確認し、公開してよいデータであることを確認します。
 4. JSONと必要なアプリ変更をコミットし、デフォルトブランチへpushします。
 
-JSON生成では `mart_user.csv` の `is_operation_member` が `true` のアカウントと、`json/nakanoshima_dashboard_ignore.json` の `ignored_account_ids` に記載したアカウントを登録情報・登録集計・投稿のすべてから除外し、`mart_drop.csv` の `open_range` が公開値の `001` または `1` の投稿だけを出力します。除外対象を変更した場合は、ignore JSONと生成データの差分を確認してから公開してください。
+JSON生成では登録情報・登録集計を `mart_user.csv` の中之島流入アカウントに限定しますが、投稿は登録時の `inflow_event_id` に関係なく、中之島向けの投稿を対象にします。運営アカウントと `json/nakanoshima_dashboard_ignore.json` の `ignored_account_ids` に記載したアカウントは、登録情報・登録集計・投稿のすべてから除外します。また、`mart_drop.csv` の公開範囲が `001` または `1` の投稿だけを出力します。除外対象を変更した場合は、ignore JSONと生成データの差分を確認してから公開してください。
 
 PagesはPythonを実行しません。CSVが変わってもJSONは自動生成されないため、更新のたびにローカル生成したJSONをコミットしてください。投稿画像はファイルをリポジトリにコピーせず、JSONに記録されたURLをブラウザーから参照します。
 

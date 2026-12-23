@@ -1,16 +1,16 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-18T02:13:34.107857+00:00",
-    "latest_timestamp": "2026-12-17 14:34:34",
+    "generated_at": "2026-12-23T00:45:30.768295+00:00",
+    "latest_timestamp": "2026-12-21 15:06:10.885",
     "period": {
       "start": "2026-10-17",
-      "end": "2026-12-17"
+      "end": "2026-12-21"
     }
   },
   "summary": {
-    "registration_count": 66,
-    "drop_count": 25
+    "registration_count": 75,
+    "drop_count": 34
   },
   "registrations": [
     {
@@ -245,6 +245,21 @@
       "count": 1,
       "nicknames": [
         "tomo"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "count": 9,
+      "nicknames": [
+        "Hiro",
+        "JIMBO",
+        "Non",
+        "sakutoshi",
+        "zzz",
+        "なかじま",
+        "チャーハンの香り",
+        "リョウ",
+        "迷子のたこ"
       ]
     }
   ],
@@ -630,7 +645,7 @@
     {
       "account_id": "f7c4ba38-60a1-702e-700b-6467f0a21503",
       "nickname": "yuzuki",
-      "created_at": "2026-12-05 14:07:52",
+      "created_at": "2026-12-05 14:07:53",
       "gender": "男性",
       "age_group": "30代"
     },
@@ -644,7 +659,7 @@
     {
       "account_id": "b764faf8-6001-701e-9ebd-ca00a0e8282a",
       "nickname": "伊藤修身",
-      "created_at": "2026-12-09 10:27:19",
+      "created_at": "2026-12-09 10:27:23",
       "gender": "男性",
       "age_group": "70代"
     },
@@ -665,51 +680,114 @@
     {
       "account_id": "67e41a88-6061-7081-2a4e-2a5abd96b064",
       "nickname": "ゆかさん",
-      "created_at": "2026-12-11 20:31:51",
+      "created_at": "2026-12-11 20:31:52",
       "gender": "女性",
       "age_group": "60代"
     },
     {
       "account_id": "57540a88-e011-7046-718f-02fa65673263",
       "nickname": "TEN.",
-      "created_at": "2026-12-12 14:13:15",
+      "created_at": "2026-12-12 14:13:16",
       "gender": "女性",
       "age_group": "30代"
     },
     {
       "account_id": "c774fa28-5031-7011-2a65-77d226d56bd0",
       "nickname": "Mokayama",
-      "created_at": "2026-12-15 08:50:29",
+      "created_at": "2026-12-15 08:50:30",
       "gender": "男性",
       "age_group": "70代"
     },
     {
       "account_id": "07149a68-6091-7059-d540-d1ff2f5fa311",
       "nickname": "Ku---",
-      "created_at": "2026-12-15 09:33:23",
+      "created_at": "2026-12-15 09:33:24",
       "gender": "女性",
       "age_group": "30代"
     },
     {
       "account_id": "9734aa58-d081-7018-89fd-36a99c1920a3",
       "nickname": "たかやまん",
-      "created_at": "2026-12-15 12:32:57",
+      "created_at": "2026-12-15 12:32:59",
       "gender": "男性",
       "age_group": "30代"
     },
     {
       "account_id": "87543a08-80a1-7099-9480-bd663934701d",
       "nickname": "すっち",
-      "created_at": "2026-12-16 14:59:22",
+      "created_at": "2026-12-16 14:59:23",
       "gender": "男性",
       "age_group": "30代"
     },
     {
       "account_id": "87443a68-a021-7052-6c5e-3e411e39063f",
       "nickname": "tomo",
-      "created_at": "2026-12-17 14:34:34",
+      "created_at": "2026-12-17 14:34:35",
       "gender": "無回答",
       "age_group": "40代"
+    },
+    {
+      "account_id": "57844a58-6081-701b-fbcc-5f45dd7c2c04",
+      "nickname": "zzz",
+      "created_at": "2026-12-18 13:31:07",
+      "gender": "男性",
+      "age_group": "40代"
+    },
+    {
+      "account_id": "e7d4ca48-30d1-70e2-9262-95100e23c3bf",
+      "nickname": "チャーハンの香り",
+      "created_at": "2026-12-18 13:42:18",
+      "gender": "男性",
+      "age_group": "40代"
+    },
+    {
+      "account_id": "e7e4fac8-7051-70cf-aa9e-ebd0583931e7",
+      "nickname": "迷子のたこ",
+      "created_at": "2026-12-18 15:21:24",
+      "gender": "女性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "37e45ac8-7081-7032-9ac5-e4eb77b4b02c",
+      "nickname": "JIMBO",
+      "created_at": "2026-12-18 19:08:42",
+      "gender": "男性",
+      "age_group": "40代"
+    },
+    {
+      "account_id": "9764aa08-5041-70e8-f7c1-99220cf0ec4c",
+      "nickname": "リョウ",
+      "created_at": "2026-12-18 19:13:44",
+      "gender": "男性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "a774aa08-6071-70b1-6819-9c026ac0c971",
+      "nickname": "sakutoshi",
+      "created_at": "2026-12-18 19:13:50",
+      "gender": "男性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "a7e49a58-2051-7015-ffd1-c0e87c33424a",
+      "nickname": "Hiro",
+      "created_at": "2026-12-18 19:14:13",
+      "gender": "男性",
+      "age_group": "40代"
+    },
+    {
+      "account_id": "d7544ad8-f001-704b-d600-36e345b42bcc",
+      "nickname": "Non",
+      "created_at": "2026-12-18 19:14:55",
+      "gender": "女性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "47941a18-4091-70dd-fb28-855bb70e18e6",
+      "nickname": "なかじま",
+      "created_at": "2026-12-18 19:16:10",
+      "gender": "男性",
+      "age_group": "30代"
     }
   ],
   "drops": [
@@ -962,6 +1040,96 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/18ab8ad3-bddd-4832-9007-87cd21c202b9_thumbnail.jpeg",
       "latitude": 34.6915628550548,
       "longitude": 135.50682206117335
+    },
+    {
+      "posted_at": "2026-12-18 13:45:12.021",
+      "account_id": "e7d4ca48-30d1-70e2-9262-95100e23c3bf",
+      "nickname": "チャーハンの香り",
+      "sentence": "北浜で1番わかりやすい待ち合わせ場所 どんな人か調べた 京阪も地下鉄も待ち合わせできる",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/1a9dcd36-3934-4fbb-b04f-c94d862bed0b.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/1a9dcd36-3934-4fbb-b04f-c94d862bed0b_thumbnail.jpeg",
+      "latitude": 34.69170798182348,
+      "longitude": 135.50685241934022
+    },
+    {
+      "posted_at": "2026-12-18 15:34:17.584",
+      "account_id": "e7e4fac8-7051-70cf-aa9e-ebd0583931e7",
+      "nickname": "迷子のたこ",
+      "sentence": "プリンの甘さと カフェラテのやさしさ。 ひと休みする午後。 こんな時間が好き。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/41e68c5e-dcab-46ee-a011-29cf892e66ec.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/41e68c5e-dcab-46ee-a011-29cf892e66ec_thumbnail.jpeg",
+      "latitude": 34.692093907148276,
+      "longitude": 135.5064687896102
+    },
+    {
+      "posted_at": "2026-12-18 15:44:09.170",
+      "account_id": "e7e4fac8-7051-70cf-aa9e-ebd0583931e7",
+      "nickname": "迷子のたこ",
+      "sentence": "日が暮れて 川に映る街のあかり。 もうすこしだけ眺めていたい。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/0c4ecadd-63be-4aed-ba57-428acb323a1f.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/0c4ecadd-63be-4aed-ba57-428acb323a1f_thumbnail.jpeg",
+      "latitude": 34.69209839471498,
+      "longitude": 135.50664316080633
+    },
+    {
+      "posted_at": "2026-12-18 19:11:58.989",
+      "account_id": "37e45ac8-7081-7032-9ac5-e4eb77b4b02c",
+      "nickname": "JIMBO",
+      "sentence": "御堂筋 夜景 イルミネーション つながり ライトアップ",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/ff5a150e-eff7-4ebd-87a9-25fd27a8202a.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/ff5a150e-eff7-4ebd-87a9-25fd27a8202a_thumbnail.jpeg",
+      "latitude": 34.695449999999994,
+      "longitude": 135.50085555555555
+    },
+    {
+      "posted_at": "2026-12-18 19:16:48.412",
+      "account_id": "9764aa08-5041-70e8-f7c1-99220cf0ec4c",
+      "nickname": "リョウ",
+      "sentence": "一年経ったなー 癒されるなー 綺麗だなー 明日も頑張ろう また明日",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/61506020-ec89-4900-a71b-d5003b1fbde5.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/61506020-ec89-4900-a71b-d5003b1fbde5_thumbnail.jpeg",
+      "latitude": 34.69212371313446,
+      "longitude": 135.50095737483264
+    },
+    {
+      "posted_at": "2026-12-18 19:17:55.845",
+      "account_id": "47941a18-4091-70dd-fb28-855bb70e18e6",
+      "nickname": "なかじま",
+      "sentence": "@ @ mp j d",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/638ffe5d-0d4e-4195-a5a8-5763dbcda214.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/638ffe5d-0d4e-4195-a5a8-5763dbcda214_thumbnail.jpeg",
+      "latitude": 34.693913,
+      "longitude": 135.502298
+    },
+    {
+      "posted_at": "2026-12-18 19:19:20.915",
+      "account_id": "a7e49a58-2051-7015-ffd1-c0e87c33424a",
+      "nickname": "Hiro",
+      "sentence": "眠らない街の真ん中で 今日も時間が流れていく 同じ夜は二度と来ない",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/1baa5bfa-5b57-420b-a3df-afb41c6a885d.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/1baa5bfa-5b57-420b-a3df-afb41c6a885d_thumbnail.jpeg",
+      "latitude": 34.69547222222222,
+      "longitude": 135.50077777777778
+    },
+    {
+      "posted_at": "2026-12-18 19:49:17.323",
+      "account_id": "a774aa08-6071-70b1-6819-9c026ac0c971",
+      "nickname": "sakutoshi",
+      "sentence": "御堂筋 イルミネーション 綺麗",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/dcf062ab-2752-44ad-8bb8-a98e89179eca.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/dcf062ab-2752-44ad-8bb8-a98e89179eca_thumbnail.jpeg",
+      "latitude": 34.69566581284806,
+      "longitude": 135.5004998254261
+    },
+    {
+      "posted_at": "2026-12-21 15:06:10.885",
+      "account_id": "87443a68-a021-7052-6c5e-3e411e39063f",
+      "nickname": "tomo",
+      "sentence": "天神橋の明かり レトロで可愛い灯り 冬は一段と素敵",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/c2037c73-e6fe-484d-ad22-8f68ffb23f48.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/c2037c73-e6fe-484d-ad22-8f68ffb23f48_thumbnail.jpeg",
+      "latitude": 34.6909096535339,
+      "longitude": 135.51179747591877
     }
   ]
 }

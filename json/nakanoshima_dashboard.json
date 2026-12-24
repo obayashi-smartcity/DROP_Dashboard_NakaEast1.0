@@ -1,16 +1,16 @@
 {
   "meta": {
     "schema_version": 1,
-    "generated_at": "2026-12-23T02:57:32.640837+00:00",
-    "latest_timestamp": "2026-12-21 15:06:10.885",
+    "generated_at": "2026-12-24T07:17:12.811569+00:00",
+    "latest_timestamp": "2026-12-24 11:27:36.010",
     "period": {
       "start": "2026-10-17",
-      "end": "2026-12-21"
+      "end": "2026-12-24"
     }
   },
   "summary": {
-    "registration_count": 75,
-    "drop_count": 66
+    "registration_count": 77,
+    "drop_count": 81
   },
   "registrations": [
     {
@@ -261,6 +261,14 @@
         "リョウ",
         "迷子のたこ"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "count": 2,
+      "nicknames": [
+        "ひらり",
+        "ハルカナタ"
+      ]
     }
   ],
   "users": [
@@ -429,8 +437,8 @@
       "account_id": "57349a68-d0d1-70da-d697-4a29270ae468",
       "nickname": "ジー",
       "created_at": "2026-10-24 13:17:47",
-      "gender": "男性",
-      "age_group": "60代"
+      "gender": "",
+      "age_group": ""
     },
     {
       "account_id": "b7740a28-a061-707b-759e-21958e6844cc",
@@ -788,6 +796,20 @@
       "created_at": "2026-12-18 19:16:10",
       "gender": "男性",
       "age_group": "30代"
+    },
+    {
+      "account_id": "3704dad8-9071-7081-5da5-d7fa2c0a455c",
+      "nickname": "ハルカナタ",
+      "created_at": "2026-12-23 17:59:37",
+      "gender": "女性",
+      "age_group": "30代"
+    },
+    {
+      "account_id": "e7946ad8-2031-70b6-1bc4-406558461ddd",
+      "nickname": "ひらり",
+      "created_at": "2026-12-23 20:14:55",
+      "gender": "女性",
+      "age_group": "40代"
     }
   ],
   "drops": [
@@ -1450,6 +1472,156 @@
       "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/c2037c73-e6fe-484d-ad22-8f68ffb23f48_thumbnail.jpeg",
       "latitude": 34.6909096535339,
       "longitude": 135.51179747591877
+    },
+    {
+      "posted_at": "2026-12-23 15:12:22.765",
+      "account_id": "724d3455-7797-4c01-923e-8270113f8566",
+      "nickname": "Botasky",
+      "sentence": "いつもの街の夜空に ふわりと浮かぶ大きな月 見上げたみんなの顔が ほんのり光に照らされて 少しだけ夢の中にいるみたい。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b8dbdb7e-a907-4cf4-9cc0-e09a3e943e0a.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b8dbdb7e-a907-4cf4-9cc0-e09a3e943e0a_thumbnail.jpeg",
+      "latitude": 34.693465552383515,
+      "longitude": 135.50534166946414
+    },
+    {
+      "posted_at": "2026-12-23 18:01:47.751",
+      "account_id": "3704dad8-9071-7081-5da5-d7fa2c0a455c",
+      "nickname": "ハルカナタ",
+      "sentence": "久々のイルミ楽しかったぁ🌃 アート作品いっぱいで楽しかった！ この子がお気に入りです🥰",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/57dfbda0-e707-4da9-a0cc-d8e5e1e30ac6.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/57dfbda0-e707-4da9-a0cc-d8e5e1e30ac6_thumbnail.jpeg",
+      "latitude": 34.692611111111106,
+      "longitude": 135.50787222222223
+    },
+    {
+      "posted_at": "2026-12-23 20:29:32.474",
+      "account_id": "e7946ad8-2031-70b6-1bc4-406558461ddd",
+      "nickname": "ひらり",
+      "sentence": "梅田から中之島方面へ 大阪シティバスで渡っていく景色が 私のとっておき",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/2ef8200b-a6bc-4bd0-80f3-060821db8f96.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/2ef8200b-a6bc-4bd0-80f3-060821db8f96_thumbnail.jpeg",
+      "latitude": 34.69440866147393,
+      "longitude": 135.5011585179227
+    },
+    {
+      "posted_at": "2026-12-23 21:13:10.610",
+      "account_id": "17c4da38-0041-70e5-3260-82d36e17fee6",
+      "nickname": "たつ",
+      "sentence": "大阪市中央公会堂プロジェクションマッピング いろんな角度からエンドレスで眺めます 毎年のお楽しみ！",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/64dc2630-007a-41f4-b98d-8e3c6a44bcd8.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/64dc2630-007a-41f4-b98d-8e3c6a44bcd8_thumbnail.jpeg",
+      "latitude": 34.69267901770288,
+      "longitude": 135.50385296344757
+    },
+    {
+      "posted_at": "2026-12-23 21:37:58.453",
+      "account_id": "37348ae8-d041-7060-4143-49f85e9ec2ea",
+      "nickname": "こぱ",
+      "sentence": "ピカピカの壁に映り込む シャンデリアの列 大阪市役所で クリスマスコンサートです",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/302b119d-dcbd-4fbd-b00b-6ea962543526.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/302b119d-dcbd-4fbd-b00b-6ea962543526_thumbnail.jpeg",
+      "latitude": 34.69379763453407,
+      "longitude": 135.5021631717682
+    },
+    {
+      "posted_at": "2026-12-23 21:42:10.325",
+      "account_id": "37348ae8-d041-7060-4143-49f85e9ec2ea",
+      "nickname": "こぱ",
+      "sentence": "中之島に ぽっかりお月さま ん？でもちょっとおかしいな リバーサイドフルムーン 月のような風船でした",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/3a4c7757-6112-4cc8-9a7e-2da0c2371a19.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/3a4c7757-6112-4cc8-9a7e-2da0c2371a19_thumbnail.jpeg",
+      "latitude": 34.69315215160302,
+      "longitude": 135.5059678504151
+    },
+    {
+      "posted_at": "2026-12-23 21:44:27.573",
+      "account_id": "37348ae8-d041-7060-4143-49f85e9ec2ea",
+      "nickname": "こぱ",
+      "sentence": "BIGスノーマンin中之島 今年も会えたね お互い元気でよかった",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/26efc9bd-0c9d-4487-a79f-7526c8c79d22.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/26efc9bd-0c9d-4487-a79f-7526c8c79d22_thumbnail.jpeg",
+      "latitude": 34.69288995373701,
+      "longitude": 135.50656544176857
+    },
+    {
+      "posted_at": "2026-12-23 21:47:56.443",
+      "account_id": "37348ae8-d041-7060-4143-49f85e9ec2ea",
+      "nickname": "こぱ",
+      "sentence": "光りかがやく中之島 大阪証券取引所も 少しおめかしして",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/6249522c-8eb6-4ade-a340-1b5d593ef040.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/6249522c-8eb6-4ade-a340-1b5d593ef040_thumbnail.jpeg",
+      "latitude": 34.69266860745355,
+      "longitude": 135.5067498872578
+    },
+    {
+      "posted_at": "2026-12-23 21:50:25.871",
+      "account_id": "37348ae8-d041-7060-4143-49f85e9ec2ea",
+      "nickname": "こぱ",
+      "sentence": "バラ園へつづく道 青い光につつまれて 思わず手をつないでる",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/8ecfea7d-6649-4404-9ab8-5b4a0faa00d6.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/8ecfea7d-6649-4404-9ab8-5b4a0faa00d6_thumbnail.jpeg",
+      "latitude": 34.692546577398076,
+      "longitude": 135.50690992408477
+    },
+    {
+      "posted_at": "2026-12-24 09:51:33.060",
+      "account_id": "c04aabf6-9500-416a-8edd-b9308ec688e7",
+      "nickname": "まちニッキ",
+      "sentence": "中之島の 心地よいコントラスト 都会なのに 落ち着ける水辺がある 好きな都市の共通項かもしれない",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/6d141d04-1522-470a-8c85-d3001a36a381.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/6d141d04-1522-470a-8c85-d3001a36a381_thumbnail.jpeg",
+      "latitude": 34.693136722183475,
+      "longitude": 135.50371420635986
+    },
+    {
+      "posted_at": "2026-12-24 09:54:11.713",
+      "account_id": "9704dac8-f051-70be-999d-386280eb417e",
+      "nickname": "ケンケン",
+      "sentence": "眠い目をこすって起きる 自転車で川辺まで 朝日が昇るのを待つ時間 みんなでコーヒー飲みながら いい時間",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/9b9837d6-a8d8-4281-bae3-da0c6966c5a6.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/9b9837d6-a8d8-4281-bae3-da0c6966c5a6_thumbnail.jpeg",
+      "latitude": 34.69296721019025,
+      "longitude": 135.50181508945778
+    },
+    {
+      "posted_at": "2026-12-24 10:01:54.400",
+      "account_id": "9704dac8-f051-70be-999d-386280eb417e",
+      "nickname": "ケンケン",
+      "sentence": "急ぎ足 ふと目につくパラソル 誰かの食べたいと 誰か売りたいが 路上で出会う",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/df656a16-a8c7-42b2-8e50-d159bb776239.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/df656a16-a8c7-42b2-8e50-d159bb776239_thumbnail.jpeg",
+      "latitude": 34.69275277777778,
+      "longitude": 135.493775
+    },
+    {
+      "posted_at": "2026-12-24 10:03:23.821",
+      "account_id": "9704dac8-f051-70be-999d-386280eb417e",
+      "nickname": "ケンケン",
+      "sentence": "ながれゆく川 と 変わりゆく空 があるから 大阪で生きていける",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/9b9a41d8-f6c7-4680-9184-e62ac7b939be.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/9b9a41d8-f6c7-4680-9184-e62ac7b939be_thumbnail.jpeg",
+      "latitude": 34.69283333333333,
+      "longitude": 135.50419722222222
+    },
+    {
+      "posted_at": "2026-12-24 10:04:51.009",
+      "account_id": "9704dac8-f051-70be-999d-386280eb417e",
+      "nickname": "ケンケン",
+      "sentence": "川に浮く 黄色いクレーンと 小さな船 あちら側に行きたい あちら側でありたい",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/f99ca27d-f65d-4022-90d9-c7190fefb300.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/f99ca27d-f65d-4022-90d9-c7190fefb300_thumbnail.jpeg",
+      "latitude": 34.69161944444444,
+      "longitude": 135.51193333333333
+    },
+    {
+      "posted_at": "2026-12-24 11:27:36.010",
+      "account_id": "97643ac8-b0a1-7060-d45d-eb5b2b499a2e",
+      "nickname": "みっちゃん",
+      "sentence": "パリのシテ島にそっくりの剣先が大好きです。 水辺や水上のレストランがもっとあって欲しい イベントはたくさんやってるが、PRがバラバラ 中之島公園のライトアップをもっとやって サップさんのフロートは楽しい。",
+      "image_file_path": "https://adpf-poc.com/machiapps/userdata/photos/machi/b06c6ce7-e007-42bf-a253-313367fbee5a.jpeg",
+      "image_file_path_thumbnail": "https://adpf-poc.com/machiapps/userdata/photos/machi/b06c6ce7-e007-42bf-a253-313367fbee5a_thumbnail.jpeg",
+      "latitude": 34.6920208128165,
+      "longitude": 135.512535504812
     }
   ]
 }
